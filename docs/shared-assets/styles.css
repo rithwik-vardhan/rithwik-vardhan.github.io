@@ -1,0 +1,106 @@
+/* ------------------------------------------------------------------
+   Site styles – navbar, banner, cards, listings, footer
+   ------------------------------------------------------------------ */
+
+h1 { font-family: "Roboto Slab", serif; color: #fff; }
+
+/* NAVBAR ------------------------------------------------------------ */
+.navbar { --bs-navbar-padding-y: 0.25rem; }
+
+.navbar-brand {
+  font-size: 1.2em;
+  font-family: "Roboto Slab", serif;
+  font-weight: 400;
+  color: #1b2c31;
+}
+.navbar-brand .brand-logo { height: 28px; width: 28px; margin-right: .45em; vertical-align: -7px; border-radius: 6px; }
+
+.navbar-expand-lg .navbar-nav .nav-link { padding: 0; margin-right: 14px; color: #1b2c31; }
+.navbar-expand-lg .navbar-nav .nav-link:hover { color: #1f7a6b; }
+.navbar-toggler { margin-right: 0 !important; }
+.navbar-toggler-icon { width: 1.2em; height: 1.2em; }
+.dropdown-toggle::after { vertical-align: .15em !important; }
+.navbar-nav .dropdown-menu { min-width: fit-content; }
+.offcanvas-body .nav-item { font-family: "Rubik", sans-serif; }
+@media (max-width: 991.98px) {
+  .offcanvas-body .nav-link { padding: .55rem 0 !important; font-size: 1.1em; border-bottom: 1px solid #e2dfda; }
+}
+
+/* TITLE BANNER (inner pages) ---------------------------------------- */
+#site-title-banner {
+  margin-block-end: 0;
+  background-color: #1b2c31;
+  background-image: radial-gradient(rgba(255,255,255,.07) 1.2px, transparent 1.6px),
+                    url("../assets/bg-contour.svg");
+  background-size: 9px 9px, cover;
+  background-position: 0 0, center;
+  color: #fff;
+}
+#site-title-banner .page-title {
+  font-family: "Roboto Slab", serif; font-weight: 700; color: #fff; font-size: 2rem; line-height: 1.2;
+}
+#site-title-banner .subtitle { color: #fff; line-height: 1.15; font-weight: 300; font-size: 1.1em; padding: 6px 0 0; margin-bottom: 0; }
+.quarto-title-block:empty, header.quarto-title-block { display: none !important; }
+
+/* Abstract + TOC card (right side) ---------------------------------- */
+.abstract { background: #fff; padding: 8px; font-size: .9em; border-radius: .2em; }
+.abstract-title { font-weight: 600; }
+
+/* FIGURES & IMAGES -------------------------------------------------- */
+figure > figcaption { margin: 5px 0 10px; font-size: .7rem; text-align: center; opacity: .7; line-height: 1.2; }
+.img-fluid, .figure-img {
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,.38);
+  border-radius: .2em;
+}
+
+/* HOME-PAGE / PROJECT CARDS ---------------------------------------- */
+.bg-contour { background-image: url("../assets/bg-contour.svg"); background-size: cover; background-position: center 60%; }
+.bg-waves   { background-image: url("../assets/bg-waves.svg"); background-size: cover; background-position: center bottom; }
+
+/* LISTING GRID (gallery) -------------------------------------------- */
+.quarto-grid-item {
+  box-shadow: rgba(14,37,52,.05) 0 3px 5px 0, rgba(14,37,52,.05) 0 1px 1px 0;
+  background: #fff;
+}
+.listings-gallery .quarto-grid-item div.post-contents { padding: 5px 10px !important; overflow: hidden; }
+.listings-gallery h5 {
+  font-size: .7em !important; text-align: center; opacity: 1 !important;
+  padding: 0; margin: 0; font-weight: 400 !important;
+  white-space: nowrap; text-overflow: ellipsis; overflow: hidden; width: 100%;
+}
+.quarto-listing { padding-top: .8em; }
+
+/* RESEARCH / RESOURCE CARDS ---------------------------------------- */
+.item-card .card-img-top { aspect-ratio: 5 / 3; object-fit: cover; height: auto; }
+.item-card .list-group-item a.card-link { font-weight: 500; }
+.tag-chip {
+  display: inline-block; font-size: .72em; padding: .1em .55em; margin: 0 .25em .25em 0;
+  border-radius: 99px; background: #e9eef4; color: #1b2c31;
+}
+.res-cat-heading { margin-top: 0 !important; }
+@media (max-width: 700px) {
+  .item-card { flex-direction: column-reverse !important; }
+  .item-card > .d-flex { max-width: 100% !important; }
+}
+
+/* SLIDES / EMBEDS --------------------------------------------------- */
+.slide-deck { border: 3px solid #dee2e6; width: 100%; aspect-ratio: 16 / 9; margin-top: 1em; }
+
+/* FOOTER ------------------------------------------------------------ */
+.footer { font-size: 15px; }
+.footer a { text-decoration: none; }
+@media (max-width: 1000px) {
+  .footer { flex-direction: column-reverse; align-items: center; padding: 1em 0; gap: .8em; }
+  .footer li { font-size: 25px; }
+}
+
+/* Quarto bits */
+.quarto-appendix-citeas { padding: 12px; border-radius: 6px; margin: 12px 0 40px; background: #fff; text-align: left; }
+.callout { margin-top: 0; }
+div.sourceCode { background: #fff; }
+
+/* remove the gap between the navbar and the banner */
+main.content, #quarto-content > main { margin-top: 0; }
+#quarto-content { padding-top: 0; }
+#quarto-content > main > * { margin-top: 0; }

@@ -1,0 +1,562 @@
+[
+  {
+    "objectID": "about/index.html",
+    "href": "about/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "About Me\n                My academic path and research interests."
+  },
+  {
+    "objectID": "about/index.html#overview",
+    "href": "about/index.html#overview",
+    "title": "Rithwik Vardhan",
+    "section": "Overview",
+    "text": "Overview\n  Hello! I’m Rithwik Vardhan Akkinepally, an M.Tech researcher (2025–27) in Water, Climate and Sustainability at the Indian Institute of Technology (IIT) Indore. I work in hydroclimatology, and I’m interested in how large-scale climate drivers shape the extremes that matter for water resources: intense rainfall, prolonged dry spells, heatwaves, and the sharp swings between drought and flood.\n  I work with Dr. Priyank J. Sharma on hydroclimatic research, and my M.Tech dissertation on flood detection beneath forest canopy is supervised by Dr. Unmesh Khati."
+  },
+  {
+    "objectID": "about/index.html#my-pathway",
+    "href": "about/index.html#my-pathway",
+    "title": "Rithwik Vardhan",
+    "section": "My Pathway",
+    "text": "My Pathway\n  I completed my B.Tech in Civil Engineering at Sreenidhi Institute of Science and Technology, Hyderabad (2019–23). I then spent about two years working in GIS and water resources at FAMS Design Solution, SVNIT Surat, and IIT Indore, before starting my M.Tech. That mix of fieldwork-minded engineering and spatial data led me to the question that now drives my work: why do some years bring too little rain and others too much, and can we trace those swings to their drivers?\n  In my M.Tech research I study hydroclimatic teleconnections: how the El Niño–Southern Oscillation (ENSO) and the Indian Ocean Dipole (IOD) modulate extreme rainfall and temperature indices. My primary study region is Madhya Pradesh, a state that spans several Köppen climate zones and therefore responds to these drivers in contrasting ways. I use long gridded records from the India Meteorological Department (IMD) and complement them with reanalysis data.\n  From there my scope has widened to hydroclimatic whiplash: compounding transitions between dry and wet extremes (drought-to-flood and flood-to-drought), starting with a detailed case study in Barmer, Rajasthan, and extending across the state.\n  My M.Tech dissertation uses ESA’s BIOMASS P-band SAR mission to test whether interferometric SAR can detect flooding beneath dense forest canopy, with NISAR as a future data source."
+  },
+  {
+    "objectID": "about/index.html#what-i-work-with",
+    "href": "about/index.html#what-i-work-with",
+    "title": "Rithwik Vardhan",
+    "section": "What I Work With",
+    "text": "What I Work With\n  \n  Data: IMD gridded rainfall and temperature data, ERA5 reanalysis, ENSO and IOD indices (ONI, DMI), flood event archives, shapefiles, NetCDF and GRIB files.\n  Methods: ETCCDI extreme indices, SPI and SPEI drought indices, Run Theory, Spearman and partial correlation, Mann–Whitney U tests with false-discovery-rate control, Modified Mann–Kendall trend tests with Sen’s slope, superposed epoch analysis, and kernel density estimation.\n  Tools: MATLAB, Python, QGIS, Excel, and command-line utilities such as wgrib2. I care about understanding the logic behind every script I use, not just running it."
+  },
+  {
+    "objectID": "about/index.html#teaching",
+    "href": "about/index.html#teaching",
+    "title": "Rithwik Vardhan",
+    "section": "Teaching",
+    "text": "Teaching\n  I have been involved in CE 203N Fluid Mechanics as a teaching assistant, designing and grading tutorial problem sets on fluid statics, Pascal’s law, and pressure measurement, and checking worked solutions for errors."
+  },
+  {
+    "objectID": "about/index.html#looking-ahead",
+    "href": "about/index.html#looking-ahead",
+    "title": "Rithwik Vardhan",
+    "section": "Looking Ahead",
+    "text": "Looking Ahead\n  I am exploring PhD opportunities in hydroclimatology, hydroinformatics, and climate change, particularly work on the drivers of drought–flood transitions and on how hydrological models can help explain them. If our interests overlap, please get in touch."
+  },
+  {
+    "objectID": "resources/index.html",
+    "href": "resources/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Helpful Resources\n                For hydroclimatology, climate data, and hydroinformatics.\n              \n    \n  \n  \n  \n  \n  \n  \n\n    \n\n    Datasets & Data Portals\n\n    \n\n    \n      \n        \n      \n      \n        IMD Gridded Daily Rainfall (0.25°)\n        India Meteorological Department's long-period daily gridded rainfall over India (0.25° × 0.25°, 1901 onward), downloadable as yearly NetCDF files.\n        IndiaRainfallNetCDF\n      \n    \n    \n\n    \n      \n        \n      \n      \n        ERA5 Reanalysis (Copernicus Climate Data Store)\n        Global hourly reanalysis from ECMWF, including precipitation, PET inputs, soil moisture, and winds.\n        ReanalysisNetCDFGRIB\n      \n    \n    \n\n    \n      \n        \n      \n      \n        CHIRPS Rainfall\n        Quasi-global, high-resolution rainfall estimates blending satellite imagery with station data.\n        RainfallSatellite\n      \n    \n    \n\n    \n      \n        \n      \n      \n        SPEI Global Drought Monitor & SPEIbase\n        Ready-made SPEI drought index data and documentation, useful for checking your own SPEI calculations.\n        DroughtSPEI\n      \n    \n    \n\n    \n      \n        \n      \n      \n        NOAA Oceanic Niño Index (ONI)\n        The standard three-month running-mean SST anomaly index used to classify El Niño and La Niña events.\n        ENSO\n      \n    \n    \n\n    \n      \n        \n      \n      \n        NOAA PSL Dipole Mode Index (DMI)\n        Time series of the Indian Ocean Dipole Mode Index, derived from SST gradients across the tropical Indian Ocean.\n        IOD\n      \n    \n    \n\n    \n      \n        \n      \n      \n        India-WRIS\n        India's Water Resources Information System, with river, reservoir, groundwater, and hydrometeorological data.\n        IndiaHydrology\n      \n    \n    \n\n    Tools & Software\n\n    \n\n    \n      \n        \n      \n      \n        xarray\n        Labelled multi-dimensional arrays in Python, ideal for NetCDF climate data.\n        PythonNetCDF\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Pangeo\n        A community and software stack for big-data geoscience in Python, with tutorials and cloud-ready examples.\n        PythonCloudGeoscience\n      \n    \n    \n\n    \n      \n        \n      \n      \n        climate_indices (Python)\n        Open-source Python package for computing SPI, SPEI, PDSI, and related climate indices.\n        PythonDrought\n      \n    \n    \n\n    \n      \n        \n      \n      \n        pyMannKendall\n        Python package for Mann–Kendall trend tests, including Modified and seasonal variants, with Sen's slope.\n        PythonTrend Analysis\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Climate Data Operators (CDO)\n        Command-line operators for fast processing of NetCDF and GRIB climate data.\n        NetCDFCommand line\n      \n    \n    \n\n    \n      \n        \n      \n      \n        wgrib2\n        NOAA's utility for reading, inventorying, and converting GRIB2 files, including conversion to NetCDF.\n        GRIBCommand line\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Cartopy\n        Python library for publication-quality maps and geospatial data analysis.\n        PythonMapping\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Google Earth Engine\n        Planetary-scale geospatial analysis platform with a vast catalogue of satellite and climate datasets.\n        Remote SensingCloud\n      \n    \n    \n\n    \n      \n        \n      \n      \n        SHAP\n        Explainable machine-learning library for attributing model predictions to input drivers.\n        PythonMachine Learning\n      \n    \n    \n\n    Hydrological Models\n\n    \n\n    \n      \n        \n      \n      \n        airGR (GR4J and relatives)\n        R package implementing the GR family of lumped rainfall–runoff models, a gentle entry point to hydrological modelling.\n        Hydrological ModellingR\n      \n    \n    \n\n    \n      \n        \n      \n      \n        VIC Hydrologic Model\n        The Variable Infiltration Capacity macroscale hydrologic model, with documentation and example setups.\n        Hydrological Modelling\n      \n    \n    \n\n    Reference & Learning\n\n    \n\n    \n      \n        \n      \n      \n        Climdex Extreme Indices (ETCCDI)\n        Definitions of the 27 core climate extreme indices (Rx1day, R95p, CDD, CWD, and more) used in extremes research.\n        ExtremesIndices\n      \n    \n    \n\n    \n      \n        \n      \n      \n        NOAA CPC ENSO Diagnostic Discussion\n        Monthly status and outlook for El Niño and La Niña from the Climate Prediction Center.\n        ENSO\n      \n    \n    \n\n    \n      \n        \n      \n      \n        HydroShare\n        Platform for sharing hydrologic data, models, and code, with a large library of reproducible examples.\n        HydrologyOpen Science\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Quarto Documentation\n        Everything for editing this site: pages, listings, themes, and publishing.\n        QuartoWeb\n      \n    \n    \n\n  No matching items"
+  },
+  {
+    "objectID": "gallery/ce203n-fluid-mechanics-tutorials/index.html",
+    "href": "gallery/ce203n-fluid-mechanics-tutorials/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "CE 203N Fluid Mechanics Tutorial Sets\n                Teaching-assistant work on fluid statics and pressure measurement."
+  },
+  {
+    "objectID": "gallery/ce203n-fluid-mechanics-tutorials/index.html#task-objectives",
+    "href": "gallery/ce203n-fluid-mechanics-tutorials/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Design tutorial questions that build conceptual understanding of fluid statics, and grade them consistently."
+  },
+  {
+    "objectID": "gallery/ce203n-fluid-mechanics-tutorials/index.html#tools-workflow",
+    "href": "gallery/ce203n-fluid-mechanics-tutorials/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Problem design around Pascal’s law and manometry.\n  Checking official solution documents for errors.\n  Conceptual walkthroughs of fluid statics, viscosity, and capillary rise."
+  },
+  {
+    "objectID": "gallery/ce203n-fluid-mechanics-tutorials/index.html#what-it-shows",
+    "href": "gallery/ce203n-fluid-mechanics-tutorials/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Sets of tutorial questions with worked reasoning. They are used as course material, so solutions are shared only through the course."
+  },
+  {
+    "objectID": "gallery/index.html",
+    "href": "gallery/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "My Project Gallery\n                Figures, maps, talks, and teaching work from research and coursework."
+  },
+  {
+    "objectID": "gallery/index.html#maps-spatial-figures",
+    "href": "gallery/index.html#maps-spatial-figures",
+    "title": "Rithwik Vardhan",
+    "section": "Maps & Spatial Figures",
+    "text": "Maps & Spatial Figures\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  BIOMASS P-band Closure-Phase Composites\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Rajasthan Flood Detection Validation Maps\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Barmer Whiplash Transition Maps\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  ENSO/IOD Correlation Maps (Madhya Pradesh)\n  \n  \n  \n  \n  \n  No matching items"
+  },
+  {
+    "objectID": "gallery/index.html#data-visualization",
+    "href": "gallery/index.html#data-visualization",
+    "title": "Rithwik Vardhan",
+    "section": "Data Visualization",
+    "text": "Data Visualization\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  ENSO Phase Mean-Shift Heatmaps\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Phase Distribution (KDE) Comparisons\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Interactive ONI & DMI Time Series\n  \n  \n  \n  \n  \n  No matching items"
+  },
+  {
+    "objectID": "gallery/index.html#papers-talks",
+    "href": "gallery/index.html#papers-talks",
+    "title": "Rithwik Vardhan",
+    "section": "Papers & Talks",
+    "text": "Papers & Talks\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  ENSO Teleconnections in Madhya Pradesh (Conference Paper)\n  \n  \n  \n  \n  \n  No matching items"
+  },
+  {
+    "objectID": "gallery/index.html#teaching-reports",
+    "href": "gallery/index.html#teaching-reports",
+    "title": "Rithwik Vardhan",
+    "section": "Teaching & Reports",
+    "text": "Teaching & Reports\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  CE 203N Fluid Mechanics Tutorial Sets\n  \n  \n  \n  \n  \n  No matching items"
+  },
+  {
+    "objectID": "gallery/enso-iod-correlation-maps/index.html",
+    "href": "gallery/enso-iod-correlation-maps/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "ENSO/IOD Correlation Maps (Madhya Pradesh)\n                Spearman correlations with significance stippling."
+  },
+  {
+    "objectID": "gallery/enso-iod-correlation-maps/index.html#task-objectives",
+    "href": "gallery/enso-iod-correlation-maps/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Show, at every grid point, where an extreme-climate index rises or falls with ENSO or IOD strength, and where that relationship is statistically significant."
+  },
+  {
+    "objectID": "gallery/enso-iod-correlation-maps/index.html#tools-workflow",
+    "href": "gallery/enso-iod-correlation-maps/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Data: IMD 0.25° gridded rainfall and temperature, 1951–2025; ONI and DMI indices.\n  Analysis and mapping in MATLAB: Spearman rank correlation, with stippling where results pass the significance threshold.\n  Partial correlation variants separate the ENSO signal from the IOD signal."
+  },
+  {
+    "objectID": "gallery/enso-iod-correlation-maps/index.html#what-it-shows",
+    "href": "gallery/enso-iod-correlation-maps/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Each cell is a grid point coloured by correlation strength and sign; stippled cells are statistically significant. Comparing maps across indices (for example Rx1day vs CDD) reveals which parts of the state respond most strongly. See the ENSO/IOD project."
+  },
+  {
+    "objectID": "gallery/rajasthan-flood-validation-maps/index.html",
+    "href": "gallery/rajasthan-flood-validation-maps/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Rajasthan Flood Detection Validation Maps\n                District-level hits and misses against the India Flood Inventory."
+  },
+  {
+    "objectID": "gallery/rajasthan-flood-validation-maps/index.html#task-objectives",
+    "href": "gallery/rajasthan-flood-validation-maps/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Judge, district by district, whether a climate-based flood detection coincides with a documented flood."
+  },
+  {
+    "objectID": "gallery/rajasthan-flood-validation-maps/index.html#tools-workflow",
+    "href": "gallery/rajasthan-flood-validation-maps/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  MATLAB (originally Python), with detections on a 0.25° grid and an administrative shapefile of 41 districts.\n  Monthly, fortnightly, and pentad time scales run in one script with built-in quality checks."
+  },
+  {
+    "objectID": "gallery/rajasthan-flood-validation-maps/index.html#what-it-shows",
+    "href": "gallery/rajasthan-flood-validation-maps/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Hits, misses, and false alarms per district, plus heatmaps across time scales. See the validation project."
+  },
+  {
+    "objectID": "gallery/biomass-closure-phase-composites/index.html",
+    "href": "gallery/biomass-closure-phase-composites/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "BIOMASS P-band Closure-Phase Composites\n                Multi-polarisation coherence and closure phase over the Amazon."
+  },
+  {
+    "objectID": "gallery/biomass-closure-phase-composites/index.html#task-objectives",
+    "href": "gallery/biomass-closure-phase-composites/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Turn raw P-band SAR products into interpretable images that can reveal changes beneath the forest canopy."
+  },
+  {
+    "objectID": "gallery/biomass-closure-phase-composites/index.html#tools-workflow",
+    "href": "gallery/biomass-closure-phase-composites/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Python and Jupyter notebook processing raw BIOMASS L1C STA products.\n  Multi-polarisation coherence, closure-phase computation, and RGB composite generation."
+  },
+  {
+    "objectID": "gallery/biomass-closure-phase-composites/index.html#what-it-shows",
+    "href": "gallery/biomass-closure-phase-composites/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Closure-phase and coherence composites that feed the under-canopy flood model. See the SAR project."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "My Research\n                Hydroclimatic extremes, teleconnections, and drought–flood dynamics in India."
+  },
+  {
+    "objectID": "research/index.html#current-projects",
+    "href": "research/index.html#current-projects",
+    "title": "Rithwik Vardhan",
+    "section": "Current Projects",
+    "text": "Current Projects\n  \n\n    \n\n    \n      \n        \n      \n      \n        ENSO/IOD Teleconnections in Madhya Pradesh\n        How El Niño, La Niña, and the Indian Ocean Dipole shape extreme rainfall and temperature indices across the climate zones of Madhya Pradesh.\n\n        \n          Details:  Read more\n          Status:  Core M.Tech research; conference paper submitted (RCRM 2026)\n          \n          \n        \n\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Hydroclimatic Whiplash in Rajasthan\n        Detecting and characterising drought-to-flood and flood-to-drought transitions, starting from a Barmer case study.\n\n        \n          Details:  Read more\n          Status:  Active; scaling from Barmer to all Rajasthan districts\n          \n          \n        \n\n      \n    \n    \n\n    \n      \n        \n      \n      \n        Validating Flood Detections Against the India Flood Inventory\n        Testing SPI-based flood detections for Rajasthan against an independent flood-event archive at monthly, fortnightly, and pentad scales.\n\n        \n          Details:  Read more\n          Status:  Active\n          \n          \n        \n\n      \n    \n    \n\n    \n      \n        \n      \n      \n        M.Tech Dissertation: Under-Canopy Flood Detection with P-band InSAR\n        Using BIOMASS P-band SAR over the Amazon to test whether amplitude, coherence, and closure phase can reveal flooding beneath forest canopy.\n\n        \n          Details:  Read more\n          Status:  Dissertation report in revision; supervised by Dr. Unmesh Khati\n          \n          \n        \n\n      \n    \n    \n\n  No matching items"
+  },
+  {
+    "objectID": "research/index.html#on-the-horizon",
+    "href": "research/index.html#on-the-horizon",
+    "title": "Rithwik Vardhan",
+    "section": "On the Horizon",
+    "text": "On the Horizon\n  \n\n    \n\n    \n      \n        \n      \n      \n        Modelling the Drivers of Drought–Flood Transitions\n        A planned, step-by-step path from climate diagnostics to simple hydrological models and driver attribution.\n\n        \n          Details:  Read more\n          Status:  Planning\n          \n          \n        \n\n      \n    \n    \n\n  No matching items"
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "ENSO/IOD Teleconnections in Madhya Pradesh\n                Extreme rainfall and temperature indices across contrasting climate zones."
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html#research-overview",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html#research-overview",
+    "title": "Rithwik Vardhan",
+    "section": "Research Overview",
+    "text": "Research Overview\n  Madhya Pradesh sits across several Köppen climate zones (Aw, BSh, and Csa/Cwa), so the same ocean–atmosphere signal can produce very different rainfall and temperature responses within one state. This project quantifies those responses for ENSO and the IOD, separately and together, using extreme-climate indices rather than seasonal totals alone."
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html#data",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html#data",
+    "title": "Rithwik Vardhan",
+    "section": "Data",
+    "text": "Data\n  \n  Climate: IMD gridded daily data at 0.25° resolution, 1951–2025, covering 526 grid points across the state.\n  Indices: ETCCDI extremes such as Rx1day, R95p, CDD, CWD, SDII, and R5TOT.\n  Drivers: Oceanic Niño Index (ONI) for ENSO and the Dipole Mode Index (DMI) for the IOD."
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html#methods",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html#methods",
+    "title": "Rithwik Vardhan",
+    "section": "Methods",
+    "text": "Methods\n  \n  Year classification into El Niño, La Niña, and Neutral phases, and the same for IOD phases.\n  Spearman rank correlation between each index and each driver at every grid point, mapped with spatial stippling for significance.\n  Mann–Whitney U tests with false-discovery-rate (FDR) correction, and kernel density comparisons of phase distributions with per-test significance (Mann–Whitney U, Kolmogorov–Smirnov, Ansari–Bradley).\n  Partial correlation to separate the ENSO and IOD signals, and superposed epoch analysis around events.\n  Modified Mann–Kendall trend tests with Sen’s slope, and phase-based composite and mean-shift analysis.\n  All analysis implemented in MATLAB."
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html#key-finding-the-r5tot-paradox",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html#key-finding-the-r5tot-paradox",
+    "title": "Rithwik Vardhan",
+    "section": "Key Finding: The “R5TOT Paradox”",
+    "text": "Key Finding: The “R5TOT Paradox”\n  Under El Niño, total rainfall is suppressed, yet episodic extremes are intensified: drier on average, with sharper bursts when rain does fall. This is one of the central results of this work and a reason to look beyond seasonal totals when assessing water-resource risk."
+  },
+  {
+    "objectID": "research/enso-iod-teleconnections-madhya-pradesh/index.html#outputs",
+    "href": "research/enso-iod-teleconnections-madhya-pradesh/index.html#outputs",
+    "title": "Rithwik Vardhan",
+    "section": "Outputs",
+    "text": "Outputs\n  \n  A conference paper on ENSO teleconnections in Madhya Pradesh, co-authored with Dr. Priyank J. Sharma and submitted to RCRM 2026.\n  Interactive ONI and DMI time-series visualisations built in HTML and Chart.js.\n  A set of correlation, stippling, and composite maps. See the gallery."
+  },
+  {
+    "objectID": "research/under-canopy-flood-sar-closure-phase/index.html",
+    "href": "research/under-canopy-flood-sar-closure-phase/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "M.Tech Dissertation: Under-Canopy Flood Detection with P-band InSAR\n                Can SAR see flooding beneath dense forest canopy?"
+  },
+  {
+    "objectID": "research/under-canopy-flood-sar-closure-phase/index.html#research-overview",
+    "href": "research/under-canopy-flood-sar-closure-phase/index.html#research-overview",
+    "title": "Rithwik Vardhan",
+    "section": "Research Overview",
+    "text": "Research Overview\n  Floods beneath forest canopy are largely invisible to optical sensors and hard to monitor on the ground. P-band SAR penetrates deep into vegetation, which makes it a promising tool. This dissertation evaluates whether P-band InSAR from the ESA BIOMASS mission can detect under-canopy floods, using SAR amplitude, coherence, and phase."
+  },
+  {
+    "objectID": "research/under-canopy-flood-sar-closure-phase/index.html#objectives",
+    "href": "research/under-canopy-flood-sar-closure-phase/index.html#objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Objectives",
+    "text": "Objectives\n  \n  Build backscatter time series to estimate flooded area.\n  Use InSAR coherence to monitor under-canopy flooding.\n  Test closure phase as a determinant of under-canopy flooding."
+  },
+  {
+    "objectID": "research/under-canopy-flood-sar-closure-phase/index.html#work-so-far",
+    "href": "research/under-canopy-flood-sar-closure-phase/index.html#work-so-far",
+    "title": "Rithwik Vardhan",
+    "section": "Work So Far",
+    "text": "Work So Far\n  \n  Notebook workflow (Python/Jupyter): processes raw BIOMASS Level-1C STA products into multi-polarisation coherence, closure-phase maps, and RGB composites for a study area in the Amazon.\n  Theoretical model (draft, October–November 2026): builds on Wig et al. (2024) to describe why flooding should produce a non-zero P-band closure phase and how this could be used to map it.\n  Project report: a first draft is complete and is being revised with my supervisors’ corrections."
+  },
+  {
+    "objectID": "research/under-canopy-flood-sar-closure-phase/index.html#next-steps",
+    "href": "research/under-canopy-flood-sar-closure-phase/index.html#next-steps",
+    "title": "Rithwik Vardhan",
+    "section": "Next Steps",
+    "text": "Next Steps\n  \n  Critically review the theoretical model.\n  Build synthetic data, combining forest radar-backscatter modelling with flood-level modelling, to link flood-level fluctuations to closure phase before using real data.\n  Validate against real data from reliable sources.\n  Extend to NISAR data in future work.\n  \n  Supervised by Dr. Unmesh Khati at IIT Indore."
+  },
+  {
+    "objectID": "research/rajasthan-flood-detection-validation/index.html",
+    "href": "research/rajasthan-flood-detection-validation/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Validating Flood Detections Against the India Flood Inventory\n                Event-level and district-level skill of SPI-based flood detection in Rajasthan."
+  },
+  {
+    "objectID": "research/rajasthan-flood-detection-validation/index.html#research-overview",
+    "href": "research/rajasthan-flood-detection-validation/index.html#research-overview",
+    "title": "Rithwik Vardhan",
+    "section": "Research Overview",
+    "text": "Research Overview\n  Flood-like wet extremes identified from gridded rainfall (an SPI-based method with a 95th-percentile threshold) are compared with the India Flood Inventory for Rajasthan. The goal is to measure how well the climate-based detections line up with documented flood events."
+  },
+  {
+    "objectID": "research/rajasthan-flood-detection-validation/index.html#setup",
+    "href": "research/rajasthan-flood-detection-validation/index.html#setup",
+    "title": "Rithwik Vardhan",
+    "section": "Setup",
+    "text": "Setup\n  \n  Detections: a 0.25° grid with codes for dry (−1), normal (0), and wet/flood (1), covering 1951–2025.\n  Reference: India Flood Inventory records for Rajasthan, with the 41 districts from an administrative shapefile.\n  Time scales: monthly, fortnightly (two per month), and pentad (72 per year), all run together in one script with built-in quality checks. The workflow began in Python and has since moved to MATLAB.\n  Thresholds: four SPI / rainfall-percentile combinations, (0.5, 90), (0.5, 95), (1, 90), and (1, 95)."
+  },
+  {
+    "objectID": "research/rajasthan-flood-detection-validation/index.html#outputs",
+    "href": "research/rajasthan-flood-detection-validation/index.html#outputs",
+    "title": "Rithwik Vardhan",
+    "section": "Outputs",
+    "text": "Outputs\n  \n  Event-level and district-level detection metrics, including an uncertainty analysis with POD, FAR, and CSI across the four threshold combinations.\n  Heatmaps and district maps of detection outcomes."
+  },
+  {
+    "objectID": "research/rajasthan-flood-detection-validation/index.html#a-limitation-worth-stating",
+    "href": "research/rajasthan-flood-detection-validation/index.html#a-limitation-worth-stating",
+    "title": "Rithwik Vardhan",
+    "section": "A Limitation Worth Stating",
+    "text": "A Limitation Worth Stating\n  The inventory lists affected districts rather than inundation footprints, so a grid-cell detection can only be judged at district level. I treat this as a constraint on what the validation can claim, and design the metrics around it.\n  Related: Hydroclimatic Whiplash in Rajasthan."
+  },
+  {
+    "objectID": "research/modelling-drought-flood-transition-drivers/index.html",
+    "href": "research/modelling-drought-flood-transition-drivers/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Modelling the Drivers of Drought–Flood Transitions\n                A layered learning and research path, from diagnostics to models."
+  },
+  {
+    "objectID": "research/modelling-drought-flood-transition-drivers/index.html#why-a-layered-path",
+    "href": "research/modelling-drought-flood-transition-drivers/index.html#why-a-layered-path",
+    "title": "Rithwik Vardhan",
+    "section": "Why a Layered Path?",
+    "text": "Why a Layered Path?\n  Full regional climate models such as WRF are powerful but heavy for a first step. I’d rather build understanding upwards, so each layer answers a question the previous one raised."
+  },
+  {
+    "objectID": "research/modelling-drought-flood-transition-drivers/index.html#the-plan",
+    "href": "research/modelling-drought-flood-transition-drivers/index.html#the-plan",
+    "title": "Rithwik Vardhan",
+    "section": "The Plan",
+    "text": "The Plan\n  \n  Diagnostics: ERA5 and IMD analysis with ENSO/IOD composites, which is the foundation already built in my thesis work.\n  Simple hydrological models: conceptual rainfall–runoff models such as GR4J and HBV, then the more physically based VIC model.\n  Land-surface models and ready-made outputs: offline land-surface simulations or existing products for soil moisture and runoff.\n  Machine learning with attribution: ML models with SHAP-based driver attribution to rank what drives transitions.\n  WRF, only if needed: reserved for a specific event case study that genuinely requires a regional atmospheric model.\n  \n  Related: Hydroclimatic Whiplash in Rajasthan."
+  },
+  {
+    "objectID": "research/hydroclimatic-whiplash-rajasthan/index.html",
+    "href": "research/hydroclimatic-whiplash-rajasthan/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Hydroclimatic Whiplash in Rajasthan\n                Drought-to-flood and flood-to-drought transitions, from Barmer outwards."
+  },
+  {
+    "objectID": "research/hydroclimatic-whiplash-rajasthan/index.html#research-overview",
+    "href": "research/hydroclimatic-whiplash-rajasthan/index.html#research-overview",
+    "title": "Rithwik Vardhan",
+    "section": "Research Overview",
+    "text": "Research Overview\n  Consecutive dry and wet extremes can be more damaging than either alone: a drought leaves soil hardened and reservoirs low, and a sudden deluge then meets a landscape poorly able to absorb it. I study these drought-to-flood (DTF) and flood-to-drought (FTD) transitions in semi-arid Rajasthan, starting with Barmer, and explore the climate drivers behind them as a general hydrological question, not one specific to a single state."
+  },
+  {
+    "objectID": "research/hydroclimatic-whiplash-rajasthan/index.html#pipeline",
+    "href": "research/hydroclimatic-whiplash-rajasthan/index.html#pipeline",
+    "title": "Rithwik Vardhan",
+    "section": "Pipeline",
+    "text": "Pipeline\n  \n  Gridded inputs: daily rainfall and potential evapotranspiration (PET), with ERA5 PET extracted from GRIB and converted to NetCDF (wgrib2).\n  Spatial weighting: Thiessen (Voronoi) polygons built in QGIS/Python, with MATLAB interpolation and shapefile masking.\n  Drought indices: semi-monthly SPEI (log-logistic distribution fitted by L-moments, with adaptive pooling and a gamma-clamp fallback for small-sample instability), SPAI-3, and a non-parametric SPI (Gringorten plotting position), extended from a single grid to a 45-grid framework.\n  Transition detection: Run Theory to identify DTF and FTD events, with circular statistics for seasonality.\n  Outputs: per-grid transition-frequency matrices, duration / magnitude / intensity metrics, and spatial maps over the Barmer shapefile."
+  },
+  {
+    "objectID": "research/hydroclimatic-whiplash-rajasthan/index.html#next-steps",
+    "href": "research/hydroclimatic-whiplash-rajasthan/index.html#next-steps",
+    "title": "Rithwik Vardhan",
+    "section": "Next Steps",
+    "text": "Next Steps\n  \n  Automate what is currently a per-district spreadsheet workflow so it runs over every Rajasthan district in MATLAB or Python.\n  Add high-resolution gridded soil moisture suitable for Indian semi-arid conditions.\n  Link transitions to ENSO and IOD phases. See the ENSO/IOD project and the validation work."
+  },
+  {
+    "objectID": "gallery/enso-teleconnections-conference-paper/index.html",
+    "href": "gallery/enso-teleconnections-conference-paper/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "ENSO Teleconnections in Madhya Pradesh (Conference Paper)\n                Submitted to RCRM 2026 with Dr. Priyank J. Sharma."
+  },
+  {
+    "objectID": "gallery/enso-teleconnections-conference-paper/index.html#task-objectives",
+    "href": "gallery/enso-teleconnections-conference-paper/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Communicate the core findings on ENSO influence over extreme rainfall in a conference-length paper."
+  },
+  {
+    "objectID": "gallery/enso-teleconnections-conference-paper/index.html#tools-workflow",
+    "href": "gallery/enso-teleconnections-conference-paper/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Analysis in MATLAB; figures and write-up prepared for conference submission."
+  },
+  {
+    "objectID": "gallery/enso-teleconnections-conference-paper/index.html#what-it-shows",
+    "href": "gallery/enso-teleconnections-conference-paper/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  The paper has been submitted to RCRM 2026. Links will be added here once it is available."
+  },
+  {
+    "objectID": "gallery/barmer-whiplash-maps/index.html",
+    "href": "gallery/barmer-whiplash-maps/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Barmer Whiplash Transition Maps\n                Where drought-to-flood and flood-to-drought transitions occur."
+  },
+  {
+    "objectID": "gallery/barmer-whiplash-maps/index.html#task-objectives",
+    "href": "gallery/barmer-whiplash-maps/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Map how often, and how intensely, a dry spell is followed by a wet extreme (or the reverse) across the Barmer study area."
+  },
+  {
+    "objectID": "gallery/barmer-whiplash-maps/index.html#tools-workflow",
+    "href": "gallery/barmer-whiplash-maps/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Thiessen (Voronoi) polygons built in QGIS and Python; MATLAB interpolation with shapefile masking.\n  SPEI/SPI computed per grid, with Run Theory used to detect transitions.\n  Outputs overlaid on the Barmer shapefile."
+  },
+  {
+    "objectID": "gallery/barmer-whiplash-maps/index.html#what-it-shows",
+    "href": "gallery/barmer-whiplash-maps/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Per-grid transition frequency, duration, magnitude, and intensity. See the whiplash project."
+  },
+  {
+    "objectID": "gallery/phase-distribution-kde-plots/index.html",
+    "href": "gallery/phase-distribution-kde-plots/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Phase Distribution (KDE) Comparisons\n                How index distributions shift between ENSO phases."
+  },
+  {
+    "objectID": "gallery/phase-distribution-kde-plots/index.html#task-objectives",
+    "href": "gallery/phase-distribution-kde-plots/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Show not just that averages differ between ENSO phases, but how the whole distribution moves."
+  },
+  {
+    "objectID": "gallery/phase-distribution-kde-plots/index.html#tools-workflow",
+    "href": "gallery/phase-distribution-kde-plots/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  MATLAB kernel density estimation per phase.\n  Per-test significance from Mann–Whitney U, Kolmogorov–Smirnov, and Ansari–Bradley tests."
+  },
+  {
+    "objectID": "gallery/phase-distribution-kde-plots/index.html#what-it-shows",
+    "href": "gallery/phase-distribution-kde-plots/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Overlapping density curves for each phase, revealing shifts in location and spread."
+  },
+  {
+    "objectID": "gallery/oni-dmi-interactive-timeseries/index.html",
+    "href": "gallery/oni-dmi-interactive-timeseries/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Interactive ONI & DMI Time Series\n                Explore ENSO and IOD histories in the browser."
+  },
+  {
+    "objectID": "gallery/oni-dmi-interactive-timeseries/index.html#task-objectives",
+    "href": "gallery/oni-dmi-interactive-timeseries/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Make ENSO and IOD phases easy to explore, so the year classifications behind my analysis can be inspected rather than taken on trust."
+  },
+  {
+    "objectID": "gallery/oni-dmi-interactive-timeseries/index.html#tools-workflow",
+    "href": "gallery/oni-dmi-interactive-timeseries/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  HTML, CSS, and JavaScript with Chart.js.\n  Phase classification (El Niño, La Niña, Neutral; positive, negative, neutral IOD) shown directly on the series."
+  },
+  {
+    "objectID": "gallery/oni-dmi-interactive-timeseries/index.html#what-it-shows",
+    "href": "gallery/oni-dmi-interactive-timeseries/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  Bars coloured by phase through time, with hover read-outs for each year or season."
+  },
+  {
+    "objectID": "gallery/enso-phase-mean-shift-heatmaps/index.html",
+    "href": "gallery/enso-phase-mean-shift-heatmaps/index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "ENSO Phase Mean-Shift Heatmaps\n                Index changes under El Niño and La Niña relative to Neutral."
+  },
+  {
+    "objectID": "gallery/enso-phase-mean-shift-heatmaps/index.html#task-objectives",
+    "href": "gallery/enso-phase-mean-shift-heatmaps/index.html#task-objectives",
+    "title": "Rithwik Vardhan",
+    "section": "Task & Objectives",
+    "text": "Task & Objectives\n  Summarise, in one figure, which indices and which climate zones shift most during each ENSO phase."
+  },
+  {
+    "objectID": "gallery/enso-phase-mean-shift-heatmaps/index.html#tools-workflow",
+    "href": "gallery/enso-phase-mean-shift-heatmaps/index.html#tools-workflow",
+    "title": "Rithwik Vardhan",
+    "section": "Tools & Workflow",
+    "text": "Tools & Workflow\n  \n  Phase-based composites in MATLAB.\n  Mann–Whitney U tests with FDR correction mark significant cells."
+  },
+  {
+    "objectID": "gallery/enso-phase-mean-shift-heatmaps/index.html#what-it-shows",
+    "href": "gallery/enso-phase-mean-shift-heatmaps/index.html#what-it-shows",
+    "title": "Rithwik Vardhan",
+    "section": "What It Shows",
+    "text": "What It Shows\n  A grid of indices against regions, coloured by mean shift. This view helped surface the “R5TOT paradox” described in the ENSO/IOD project."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Homepage"
+  },
+  {
+    "objectID": "index.html#hydroclimate-extremes",
+    "href": "index.html#hydroclimate-extremes",
+    "title": "Rithwik Vardhan",
+    "section": "Hydroclimate & Extremes",
+    "text": "Hydroclimate & Extremes\n  \n  Teleconnections (ENSO & IOD)\n  Extreme Rainfall & Temperature Indices\n  Drought–Flood Dynamics & Whiplash\n  Climate Change & Water Resources"
+  },
+  {
+    "objectID": "index.html#hydroinformatics-remote-sensing",
+    "href": "index.html#hydroinformatics-remote-sensing",
+    "title": "Rithwik Vardhan",
+    "section": "Hydroinformatics & Remote Sensing",
+    "text": "Hydroinformatics & Remote Sensing\n  \n  Gridded Climate Data (IMD, ERA5)\n  Statistical & Trend Analysis\n  SAR Remote Sensing\n  Scientific Computing in MATLAB & Python"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Rithwik Vardhan",
+    "section": "",
+    "text": "Links & Contact\n                For enquiries, collaborations, or comments."
+  },
+  {
+    "objectID": "contact.html#my-links",
+    "href": "contact.html#my-links",
+    "title": "Rithwik Vardhan",
+    "section": "My Links",
+    "text": "My Links"
+  },
+  {
+    "objectID": "contact.html#connecting-with-me",
+    "href": "contact.html#connecting-with-me",
+    "title": "Rithwik Vardhan",
+    "section": "Connecting with Me",
+    "text": "Connecting with Me\n  Interested in collaborating, discussing a project, or comparing notes on hydroclimate research? You can find my code and updates on GitHub."
+  }
+]

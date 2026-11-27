@@ -1,0 +1,41 @@
+---
+title: "About Me"
+subtitle: "My academic path and research interests."
+keywords: about, about me
+author-meta: Rithwik Vardhan Akkinepally
+date: 2026-01-01
+date-modified: today
+description-meta: "Learn about my academic path and research interests in hydroclimatology."
+abstract: "This page outlines my education and research pathway: from civil engineering and GIS work to hydroclimatic research on teleconnections, climate extremes, and drought–flood dynamics."
+comments: false
+---
+
+## Overview
+
+Hello! I'm Rithwik Vardhan Akkinepally, an M.Tech researcher (2025–27) in **Water, Climate and Sustainability** at the Indian Institute of Technology (IIT) Indore. I work in hydroclimatology, and I'm interested in how large-scale climate drivers shape the extremes that matter for water resources: intense rainfall, prolonged dry spells, heatwaves, and the sharp swings between drought and flood.
+
+I work with Dr. Priyank J. Sharma on hydroclimatic research, and my M.Tech dissertation on flood detection beneath forest canopy is supervised by Dr. Unmesh Khati.
+
+## My Pathway
+
+I completed my **B.Tech in Civil Engineering** at Sreenidhi Institute of Science and Technology, Hyderabad (2019–23). I then spent about two years working in **GIS and water resources** at FAMS Design Solution, SVNIT Surat, and IIT Indore, before starting my M.Tech. That mix of fieldwork-minded engineering and spatial data led me to the question that now drives my work: *why do some years bring too little rain and others too much, and can we trace those swings to their drivers?*
+
+In my M.Tech research I study **hydroclimatic teleconnections**: how the El Niño–Southern Oscillation (ENSO) and the Indian Ocean Dipole (IOD) modulate extreme rainfall and temperature indices. My primary study region is **Madhya Pradesh**, a state that spans several Köppen climate zones and therefore responds to these drivers in contrasting ways. I use long gridded records from the India Meteorological Department (IMD) and complement them with reanalysis data.
+
+From there my scope has widened to **hydroclimatic whiplash**: compounding transitions between dry and wet extremes (drought-to-flood and flood-to-drought), starting with a detailed case study in Barmer, Rajasthan, and extending across the state.
+
+My **M.Tech dissertation** uses ESA's BIOMASS P-band SAR mission to test whether interferometric SAR can detect flooding beneath dense forest canopy, with NISAR as a future data source.
+
+## What I Work With
+
+- **Data:** IMD gridded rainfall and temperature data, ERA5 reanalysis, ENSO and IOD indices (ONI, DMI), flood event archives, shapefiles, NetCDF and GRIB files.
+- **Methods:** ETCCDI extreme indices, SPI and SPEI drought indices, Run Theory, Spearman and partial correlation, Mann–Whitney U tests with false-discovery-rate control, Modified Mann–Kendall trend tests with Sen's slope, superposed epoch analysis, and kernel density estimation.
+- **Tools:** MATLAB, Python, QGIS, Excel, and command-line utilities such as `wgrib2`. I care about understanding the logic behind every script I use, not just running it.
+
+## Teaching
+
+I have been involved in **CE 203N Fluid Mechanics** as a teaching assistant, designing and grading tutorial problem sets on fluid statics, Pascal's law, and pressure measurement, and checking worked solutions for errors.
+
+## Looking Ahead
+
+I am exploring PhD opportunities in **hydroclimatology, hydroinformatics, and climate change**, particularly work on the drivers of drought–flood transitions and on how hydrological models can help explain them. If our interests overlap, please [get in touch](../contact.qmd).

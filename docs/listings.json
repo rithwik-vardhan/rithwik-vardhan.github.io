@@ -1,0 +1,24 @@
+[
+  {
+    "listing": "/resources/index.html",
+    "items": []
+  },
+  {
+    "listing": "/gallery/index.html",
+    "items": [
+      "/gallery/biomass-closure-phase-composites/index.html",
+      "/gallery/rajasthan-flood-validation-maps/index.html",
+      "/gallery/barmer-whiplash-maps/index.html",
+      "/gallery/enso-iod-correlation-maps/index.html",
+      "/gallery/enso-phase-mean-shift-heatmaps/index.html",
+      "/gallery/phase-distribution-kde-plots/index.html",
+      "/gallery/oni-dmi-interactive-timeseries/index.html",
+      "/gallery/enso-teleconnections-conference-paper/index.html",
+      "/gallery/ce203n-fluid-mechanics-tutorials/index.html"
+    ]
+  },
+  {
+    "listing": "/research/index.html",
+    "items": []
+  }
+]
