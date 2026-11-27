@@ -1,0 +1,30 @@
+---
+title: "ENSO Phase Mean-Shift Heatmaps"
+subtitle: "Index changes under El Niño and La Niña relative to Neutral."
+abstract: "Heatmaps comparing the mean shift of rainfall extreme indices under El Niño and La Niña against Neutral years."
+date: 2026-08-25
+date-modified: today
+categories:
+  - Data Gallery
+image: ../../assets/thumbs/thumb-meanshift-heatmap.svg
+image-alt: "Abstract heatmap grid with significance marks."
+---
+
+## Task & Objectives
+
+Summarise, in one figure, which indices and which climate zones shift most during each ENSO phase.
+
+## Tools & Workflow
+
+- Phase-based composites in MATLAB.
+- Mann–Whitney U tests with FDR correction mark significant cells.
+
+## What It Shows
+
+A grid of indices against regions, coloured by mean shift. This view helped surface the “R5TOT paradox” described in the [ENSO/IOD project](../../research/enso-iod-teleconnections-madhya-pradesh/index.qmd).
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

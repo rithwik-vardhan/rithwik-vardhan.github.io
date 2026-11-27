@@ -1,0 +1,43 @@
+---
+title: "ENSO/IOD Teleconnections in Madhya Pradesh"
+subtitle: Extreme rainfall and temperature indices across contrasting climate zones.
+date: 2026-01-01
+date-modified: today
+abstract: "This project asks how El Niño–Southern Oscillation (ENSO) and the Indian Ocean Dipole (IOD) modulate extreme rainfall and temperature in Madhya Pradesh, using 75 years of IMD gridded data and a suite of non-parametric statistical tests."
+categories:
+  - Graduate
+  - Teleconnections
+  - Climate Extremes
+  - Madhya Pradesh
+image: ../../assets/research/img-research-enso.svg
+image-alt: "Abstract illustration of alternating positive and negative index bars."
+---
+
+## Research Overview
+
+Madhya Pradesh sits across several Köppen climate zones (Aw, BSh, and Csa/Cwa), so the same ocean–atmosphere signal can produce very different rainfall and temperature responses within one state. This project quantifies those responses for **ENSO** and the **IOD**, separately and together, using extreme-climate indices rather than seasonal totals alone.
+
+## Data
+
+- **Climate:** IMD gridded daily data at 0.25° resolution, 1951–2025, covering 526 grid points across the state.
+- **Indices:** ETCCDI extremes such as Rx1day, R95p, CDD, CWD, SDII, and R5TOT.
+- **Drivers:** Oceanic Niño Index (ONI) for ENSO and the Dipole Mode Index (DMI) for the IOD.
+
+## Methods
+
+- Year classification into El Niño, La Niña, and Neutral phases, and the same for IOD phases.
+- Spearman rank correlation between each index and each driver at every grid point, mapped with spatial stippling for significance.
+- Mann–Whitney U tests with false-discovery-rate (FDR) correction, and kernel density comparisons of phase distributions with per-test significance (Mann–Whitney U, Kolmogorov–Smirnov, Ansari–Bradley).
+- Partial correlation to separate the ENSO and IOD signals, and superposed epoch analysis around events.
+- Modified Mann–Kendall trend tests with Sen's slope, and phase-based composite and mean-shift analysis.
+- All analysis implemented in **MATLAB**.
+
+## Key Finding: The "R5TOT Paradox"
+
+Under El Niño, total rainfall is suppressed, yet episodic extremes are intensified: drier on average, with sharper bursts when rain does fall. This is one of the central results of this work and a reason to look beyond seasonal totals when assessing water-resource risk.
+
+## Outputs
+
+- A conference paper on ENSO teleconnections in Madhya Pradesh, co-authored with Dr. Priyank J. Sharma and submitted to RCRM 2026.
+- Interactive ONI and DMI time-series visualisations built in HTML and Chart.js.
+- A set of correlation, stippling, and composite maps. See the [gallery](../../gallery/index.qmd).

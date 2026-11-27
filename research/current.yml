@@ -1,0 +1,35 @@
+- name: "ENSO/IOD Teleconnections in Madhya Pradesh"
+  category: Current Projects
+  custom-field: "How El Niño, La Niña, and the Indian Ocean Dipole shape extreme rainfall and temperature indices across the climate zones of Madhya Pradesh."
+  href: ./enso-iod-teleconnections-madhya-pradesh/
+  status: "Core M.Tech research; conference paper submitted (RCRM 2026)"
+  href2:
+  href3:
+  image: ../assets/research/img-research-enso.svg
+
+- name: Hydroclimatic Whiplash in Rajasthan
+  category: Current Projects
+  custom-field: "Detecting and characterising drought-to-flood and flood-to-drought transitions, starting from a Barmer case study."
+  href: ./hydroclimatic-whiplash-rajasthan/
+  status: "Active; scaling from Barmer to all Rajasthan districts"
+  href2:
+  href3:
+  image: ../assets/research/img-research-whiplash.svg
+
+- name: Validating Flood Detections Against the India Flood Inventory
+  category: Current Projects
+  custom-field: "Testing SPI-based flood detections for Rajasthan against an independent flood-event archive at monthly, fortnightly, and pentad scales."
+  href: ./rajasthan-flood-detection-validation/
+  status: "Active"
+  href2:
+  href3:
+  image: ../assets/research/img-research-validation.svg
+
+- name: "M.Tech Dissertation: Under-Canopy Flood Detection with P-band InSAR"
+  category: Current Projects
+  custom-field: "Using BIOMASS P-band SAR over the Amazon to test whether amplitude, coherence, and closure phase can reveal flooding beneath forest canopy."
+  href: ./under-canopy-flood-sar-closure-phase/
+  status: "Dissertation report in revision; supervised by Dr. Unmesh Khati"
+  href2:
+  href3:
+  image: ../assets/research/img-research-sar.svg

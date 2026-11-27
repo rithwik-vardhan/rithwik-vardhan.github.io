@@ -1,0 +1,22 @@
+---
+title: "Error 404: Page Not Found"
+subtitle: "Uh oh! This is not the page you are looking for."
+description: "The page you were searching for cannot be located. Perhaps it was moved or renamed."
+date: today
+toc: false
+listing:
+  - id: site-listings
+    contents:
+      - "about/index.qmd"
+      - "research/index.qmd"
+      - "gallery/index.qmd"
+      - "resources/index.qmd"
+    type: grid
+    grid-columns: 2
+    fields:
+      - title
+      - subtitle
+---
+
+:::{#site-listings}
+:::

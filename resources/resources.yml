@@ -1,0 +1,139 @@
+# ---- Datasets & data portals ------------------------------------------------
+- name: "IMD Gridded Daily Rainfall (0.25°)"
+  category: Dataset
+  custom-field: "India Meteorological Department's long-period daily gridded rainfall over India (0.25° × 0.25°, 1901 onward), downloadable as yearly NetCDF files."
+  href: https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html
+  tags: India, Rainfall, NetCDF
+  image: ../assets/resources/tile-dataset.svg
+- name: ERA5 Reanalysis (Copernicus Climate Data Store)
+  category: Dataset
+  custom-field: "Global hourly reanalysis from ECMWF, including precipitation, PET inputs, soil moisture, and winds."
+  href: https://cds.climate.copernicus.eu/
+  tags: Reanalysis, NetCDF, GRIB
+  image: ../assets/resources/tile-dataset.svg
+- name: CHIRPS Rainfall
+  category: Dataset
+  custom-field: "Quasi-global, high-resolution rainfall estimates blending satellite imagery with station data."
+  href: https://www.chc.ucsb.edu/data/chirps
+  tags: Rainfall, Satellite
+  image: ../assets/resources/tile-dataset.svg
+- name: SPEI Global Drought Monitor & SPEIbase
+  category: Dataset
+  custom-field: "Ready-made SPEI drought index data and documentation, useful for checking your own SPEI calculations."
+  href: https://spei.csic.es/
+  tags: Drought, SPEI
+  image: ../assets/resources/tile-dataset.svg
+- name: NOAA Oceanic Niño Index (ONI)
+  category: Dataset
+  custom-field: "The standard three-month running-mean SST anomaly index used to classify El Niño and La Niña events."
+  href: https://origin.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php
+  tags: ENSO
+  image: ../assets/resources/tile-dataset.svg
+- name: NOAA PSL Dipole Mode Index (DMI)
+  category: Dataset
+  custom-field: "Time series of the Indian Ocean Dipole Mode Index, derived from SST gradients across the tropical Indian Ocean."
+  href: https://psl.noaa.gov/gcos_wgsp/Timeseries/DMI/
+  tags: IOD
+  image: ../assets/resources/tile-dataset.svg
+- name: India-WRIS
+  category: Dataset
+  custom-field: "India's Water Resources Information System, with river, reservoir, groundwater, and hydrometeorological data."
+  href: https://indiawris.gov.in/wris/
+  tags: India, Hydrology
+  image: ../assets/resources/tile-dataset.svg
+
+# ---- Tools & software --------------------------------------------------------
+- name: xarray
+  category: Tool
+  custom-field: "Labelled multi-dimensional arrays in Python, ideal for NetCDF climate data."
+  href: https://docs.xarray.dev/
+  tags: Python, NetCDF
+  image: ../assets/resources/tile-tool.svg
+- name: Pangeo
+  category: Tool
+  custom-field: "A community and software stack for big-data geoscience in Python, with tutorials and cloud-ready examples."
+  href: https://pangeo.io/
+  tags: Python, Cloud, Geoscience
+  image: ../assets/resources/tile-tool.svg
+- name: climate_indices (Python)
+  category: Tool
+  custom-field: "Open-source Python package for computing SPI, SPEI, PDSI, and related climate indices."
+  href: https://github.com/monocongo/climate_indices
+  tags: Python, Drought
+  image: ../assets/resources/tile-tool.svg
+- name: pyMannKendall
+  category: Tool
+  custom-field: "Python package for Mann–Kendall trend tests, including Modified and seasonal variants, with Sen's slope."
+  href: https://github.com/mmhs013/pyMannKendall
+  tags: Python, Trend Analysis
+  image: ../assets/resources/tile-tool.svg
+- name: Climate Data Operators (CDO)
+  category: Tool
+  custom-field: "Command-line operators for fast processing of NetCDF and GRIB climate data."
+  href: https://code.mpimet.mpg.de/projects/cdo
+  tags: NetCDF, Command line
+  image: ../assets/resources/tile-tool.svg
+- name: wgrib2
+  category: Tool
+  custom-field: "NOAA's utility for reading, inventorying, and converting GRIB2 files, including conversion to NetCDF."
+  href: https://www.cpc.ncep.noaa.gov/products/wesley/wgrib2/
+  tags: GRIB, Command line
+  image: ../assets/resources/tile-tool.svg
+- name: Cartopy
+  category: Tool
+  custom-field: "Python library for publication-quality maps and geospatial data analysis."
+  href: https://scitools.org.uk/cartopy/docs/latest/
+  tags: Python, Mapping
+  image: ../assets/resources/tile-tool.svg
+- name: Google Earth Engine
+  category: Tool
+  custom-field: "Planetary-scale geospatial analysis platform with a vast catalogue of satellite and climate datasets."
+  href: https://earthengine.google.com/
+  tags: Remote Sensing, Cloud
+  image: ../assets/resources/tile-tool.svg
+- name: SHAP
+  category: Tool
+  custom-field: "Explainable machine-learning library for attributing model predictions to input drivers."
+  href: https://shap.readthedocs.io/
+  tags: Python, Machine Learning
+  image: ../assets/resources/tile-tool.svg
+
+# ---- Models ----------------------------------------------------------------------
+- name: airGR (GR4J and relatives)
+  category: Model
+  custom-field: "R package implementing the GR family of lumped rainfall–runoff models, a gentle entry point to hydrological modelling."
+  href: https://hydrogr.github.io/airGR/
+  tags: Hydrological Modelling, R
+  image: ../assets/resources/tile-tutorial.svg
+- name: VIC Hydrologic Model
+  category: Model
+  custom-field: "The Variable Infiltration Capacity macroscale hydrologic model, with documentation and example setups."
+  href: https://vic.readthedocs.io/
+  tags: Hydrological Modelling
+  image: ../assets/resources/tile-tutorial.svg
+
+# ---- Reference & learning ------------------------------------------------------
+- name: Climdex Extreme Indices (ETCCDI)
+  category: Reference
+  custom-field: "Definitions of the 27 core climate extreme indices (Rx1day, R95p, CDD, CWD, and more) used in extremes research."
+  href: http://etccdi.pacificclimate.org/list_27_indices.shtml
+  tags: Extremes, Indices
+  image: ../assets/resources/tile-website.svg
+- name: NOAA CPC ENSO Diagnostic Discussion
+  category: Reference
+  custom-field: "Monthly status and outlook for El Niño and La Niña from the Climate Prediction Center."
+  href: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/
+  tags: ENSO
+  image: ../assets/resources/tile-website.svg
+- name: HydroShare
+  category: Reference
+  custom-field: "Platform for sharing hydrologic data, models, and code, with a large library of reproducible examples."
+  href: https://www.hydroshare.org/
+  tags: Hydrology, Open Science
+  image: ../assets/resources/tile-website.svg
+- name: Quarto Documentation
+  category: Reference
+  custom-field: "Everything for editing this site: pages, listings, themes, and publishing."
+  href: https://quarto.org/docs/websites/
+  tags: Quarto, Web
+  image: ../assets/resources/tile-website.svg

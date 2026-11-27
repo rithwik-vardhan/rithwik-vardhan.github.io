@@ -1,0 +1,12 @@
+---
+title: "Helpful Resources"
+subtitle: For hydroclimatology, climate data, and hydroinformatics.
+abstract: "A short, curated list of datasets, software, models, and references that I keep coming back to for hydroclimate research. Items are grouped by type, and I add to the list as I learn."
+date-modified: today
+date: 2026-01-01
+keywords: resources, hydroclimatology, datasets
+listing:
+  template: resources.ejs
+  contents: resources.yml
+  page-size: 100
+---

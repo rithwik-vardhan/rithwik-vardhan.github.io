@@ -1,0 +1,23 @@
+---
+title: "Links & Contact"
+subtitle: "For enquiries, collaborations, or comments."
+abstract: "This page lists my profiles and the best ways to reach me."
+date: today
+date-modified: today
+toc: false
+---
+
+## My Links
+
+```{=html}
+<p class="fs-1">
+  <a class="me-3" href="https://github.com/rithwik-vardhan" aria-label="GitHub"><i class="bi bi-github"></i></a>
+</p>
+```
+
+## Connecting with Me
+
+Interested in collaborating, discussing a project, or comparing notes on hydroclimate research? You can find my code and updates on [GitHub](https://github.com/rithwik-vardhan).
+
+<!-- To add an email or LinkedIn link, add it here, e.g.
+     Email me at [name@example.com](mailto:name@example.com), or find me on [LinkedIn](https://www.linkedin.com/in/your-profile/). -->

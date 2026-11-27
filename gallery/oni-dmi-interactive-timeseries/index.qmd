@@ -1,0 +1,30 @@
+---
+title: "Interactive ONI & DMI Time Series"
+subtitle: "Explore ENSO and IOD histories in the browser."
+abstract: "An interactive HTML and Chart.js view of the Oceanic Niño Index and Dipole Mode Index with phase classification."
+date: 2026-08-10
+date-modified: today
+categories:
+  - Data Gallery
+image: ../../assets/thumbs/thumb-enso-series.svg
+image-alt: "Abstract bar series in red and blue."
+---
+
+## Task & Objectives
+
+Make ENSO and IOD phases easy to explore, so the year classifications behind my analysis can be inspected rather than taken on trust.
+
+## Tools & Workflow
+
+- HTML, CSS, and JavaScript with Chart.js.
+- Phase classification (El Niño, La Niña, Neutral; positive, negative, neutral IOD) shown directly on the series.
+
+## What It Shows
+
+Bars coloured by phase through time, with hover read-outs for each year or season.
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

@@ -1,0 +1,31 @@
+---
+title: "ENSO/IOD Correlation Maps (Madhya Pradesh)"
+subtitle: "Spearman correlations with significance stippling."
+abstract: "Gridded maps showing how extreme rainfall and temperature indices correlate with ENSO and the IOD across 526 grid points in Madhya Pradesh."
+date: 2026-08-01
+date-modified: today
+categories:
+  - Map Gallery
+image: ../../assets/thumbs/thumb-enso-iod-maps.svg
+image-alt: "Abstract grid map with stippled cells."
+---
+
+## Task & Objectives
+
+Show, at every grid point, where an extreme-climate index rises or falls with ENSO or IOD strength, and where that relationship is statistically significant.
+
+## Tools & Workflow
+
+- Data: IMD 0.25° gridded rainfall and temperature, 1951–2025; ONI and DMI indices.
+- Analysis and mapping in MATLAB: Spearman rank correlation, with stippling where results pass the significance threshold.
+- Partial correlation variants separate the ENSO signal from the IOD signal.
+
+## What It Shows
+
+Each cell is a grid point coloured by correlation strength and sign; stippled cells are statistically significant. Comparing maps across indices (for example Rx1day vs CDD) reveals which parts of the state respond most strongly. See the [ENSO/IOD project](../../research/enso-iod-teleconnections-madhya-pradesh/index.qmd).
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

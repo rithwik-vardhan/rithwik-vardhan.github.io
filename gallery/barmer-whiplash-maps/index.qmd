@@ -1,0 +1,31 @@
+---
+title: "Barmer Whiplash Transition Maps"
+subtitle: "Where drought-to-flood and flood-to-drought transitions occur."
+abstract: "Spatial summaries of hydroclimatic whiplash across Barmer, Rajasthan, built on Thiessen-polygon weighted gridded data."
+date: 2026-09-01
+date-modified: today
+categories:
+  - Map Gallery
+image: ../../assets/thumbs/thumb-whiplash-maps.svg
+image-alt: "Abstract map of Thiessen polygons in varied colours."
+---
+
+## Task & Objectives
+
+Map how often, and how intensely, a dry spell is followed by a wet extreme (or the reverse) across the Barmer study area.
+
+## Tools & Workflow
+
+- Thiessen (Voronoi) polygons built in QGIS and Python; MATLAB interpolation with shapefile masking.
+- SPEI/SPI computed per grid, with Run Theory used to detect transitions.
+- Outputs overlaid on the Barmer shapefile.
+
+## What It Shows
+
+Per-grid transition frequency, duration, magnitude, and intensity. See the [whiplash project](../../research/hydroclimatic-whiplash-rajasthan/index.qmd).
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

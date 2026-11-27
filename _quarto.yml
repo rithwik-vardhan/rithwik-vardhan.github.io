@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages: Settings > Pages > "Deploy from a branch" > main /docs
+  resources:
+    - assets/**             # SVG artwork referenced from CSS / listings
+
+website:
+  title: Rithwik Vardhan
+  site-url: https://rithwik-vardhan.github.io
+  repo-url: https://github.com/rithwik-vardhan/rithwik-vardhan.github.io
+  description: "Portfolio of Rithwik Vardhan – hydroclimatology, climate extremes, and hydroinformatics research at IIT Indore."
+  favicon: assets/favicon.svg
+  page-navigation: false
+  back-to-top-navigation: false
+  bread-crumbs: true
+  search: false
+  open-graph: true
+
+format:
+  html:
+    date-modified: today
+    author:
+      - name: Rithwik Vardhan Akkinepally
+    theme: shared-assets/theme.scss
+    css: shared-assets/styles.css
+    template: shared-assets/template.html
+    date-format: iso
+    abstract-title: "What's This About?"
+    toc: true
+    toc-title: "On This Page:"
+    toc-depth: 3
+    toc-location: right
+    smooth-scroll: true
+    number-sections: false
+    pagetitle: "{{< meta title >}} | Rithwik Vardhan"
+    title-block-banner: false
+    anchor-sections: true
+    highlight-style: github
+    link-external-newwindow: true
+    code-link: true
+    code-overflow: scroll
+    grid:
+      body-width: 800px
+      margin-width: 350px
+      sidebar-width: 220px
+    lightbox: auto

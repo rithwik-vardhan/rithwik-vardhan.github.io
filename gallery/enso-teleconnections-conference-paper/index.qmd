@@ -1,0 +1,29 @@
+---
+title: "ENSO Teleconnections in Madhya Pradesh (Conference Paper)"
+subtitle: "Submitted to RCRM 2026 with Dr. Priyank J. Sharma."
+abstract: "A conference paper on ENSO teleconnections with extreme rainfall in Madhya Pradesh, co-authored with my supervisor."
+date: 2026-08-30
+date-modified: today
+categories:
+  - Talk Gallery
+image: ../../assets/thumbs/thumb-conference-paper.svg
+image-alt: "Illustration of a paper document."
+---
+
+## Task & Objectives
+
+Communicate the core findings on ENSO influence over extreme rainfall in a conference-length paper.
+
+## Tools & Workflow
+
+- Analysis in MATLAB; figures and write-up prepared for conference submission.
+
+## What It Shows
+
+The paper has been submitted to RCRM 2026. Links will be added here once it is available.
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

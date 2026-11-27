@@ -1,0 +1,39 @@
+---
+title: "M.Tech Dissertation: Under-Canopy Flood Detection with P-band InSAR"
+subtitle: Can SAR see flooding beneath dense forest canopy?
+date: 2026-10-01
+date-modified: today
+abstract: "Optical sensors cannot see water beneath a dense canopy. Long-wavelength P-band SAR from the ESA BIOMASS mission can. My dissertation tests whether backscatter, InSAR coherence, and closure phase can detect and map under-canopy flooding."
+categories:
+  - Graduate
+  - Remote Sensing
+  - SAR
+  - Floods
+image: ../../assets/research/img-research-sar.svg
+image-alt: "Abstract illustration of interferometric phase fringes."
+---
+
+## Research Overview
+
+Floods beneath forest canopy are largely invisible to optical sensors and hard to monitor on the ground. P-band SAR penetrates deep into vegetation, which makes it a promising tool. This dissertation evaluates whether **P-band InSAR from the ESA BIOMASS mission can detect under-canopy floods**, using SAR amplitude, coherence, and phase.
+
+## Objectives
+
+1. Build **backscatter time series** to estimate flooded area.
+2. Use **InSAR coherence** to monitor under-canopy flooding.
+3. Test **closure phase** as a determinant of under-canopy flooding.
+
+## Work So Far
+
+- **Notebook workflow (Python/Jupyter):** processes raw BIOMASS Level-1C STA products into multi-polarisation coherence, closure-phase maps, and RGB composites for a study area in the Amazon.
+- **Theoretical model (draft, October–November 2026):** builds on Wig et al. (2024) to describe why flooding should produce a non-zero P-band closure phase and how this could be used to map it.
+- **Project report:** a first draft is complete and is being revised with my supervisors' corrections.
+
+## Next Steps
+
+1. Critically review the theoretical model.
+2. Build synthetic data, combining forest radar-backscatter modelling with flood-level modelling, to link flood-level fluctuations to closure phase before using real data.
+3. Validate against real data from reliable sources.
+4. Extend to NISAR data in future work.
+
+Supervised by Dr. Unmesh Khati at IIT Indore.

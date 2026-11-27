@@ -1,0 +1,36 @@
+---
+title: "Validating Flood Detections Against the India Flood Inventory"
+subtitle: Event-level and district-level skill of SPI-based flood detection in Rajasthan.
+date: 2026-01-01
+date-modified: today
+abstract: "An index is only useful if it finds real floods. This project checks flood detections from an SPI plus 95th-percentile method against an independent flood-event archive, district by district and across three time scales."
+categories:
+  - Graduate
+  - Floods
+  - Validation
+  - Rajasthan
+image: ../../assets/research/img-research-validation.svg
+image-alt: "Abstract map of district polygons coloured by detection outcome."
+---
+
+## Research Overview
+
+Flood-like wet extremes identified from gridded rainfall (an SPI-based method with a 95th-percentile threshold) are compared with the **India Flood Inventory** for Rajasthan. The goal is to measure how well the climate-based detections line up with documented flood events.
+
+## Setup
+
+- **Detections:** a 0.25° grid with codes for dry (−1), normal (0), and wet/flood (1), covering 1951–2025.
+- **Reference:** India Flood Inventory records for Rajasthan, with the 41 districts from an administrative shapefile.
+- **Time scales:** monthly, fortnightly (two per month), and pentad (72 per year), all run together in one script with built-in quality checks. The workflow began in Python and has since moved to MATLAB.
+- **Thresholds:** four SPI / rainfall-percentile combinations, (0.5, 90), (0.5, 95), (1, 90), and (1, 95).
+
+## Outputs
+
+- Event-level and district-level detection metrics, including an uncertainty analysis with POD, FAR, and CSI across the four threshold combinations.
+- Heatmaps and district maps of detection outcomes.
+
+## A Limitation Worth Stating
+
+The inventory lists *affected districts* rather than inundation footprints, so a grid-cell detection can only be judged at district level. I treat this as a constraint on what the validation can claim, and design the metrics around it.
+
+Related: [Hydroclimatic Whiplash in Rajasthan](../hydroclimatic-whiplash-rajasthan/index.qmd).

@@ -1,0 +1,27 @@
+---
+title: "My Research"
+subtitle: Hydroclimatic extremes, teleconnections, and drought–flood dynamics in India.
+date: 2026-01-01
+date-modified: today
+abstract: "My work uses long gridded climate records and statistical, hydrological, and remote-sensing tools to understand how large-scale climate drivers shape extreme rainfall, drought, and flooding, with a focus on Madhya Pradesh and Rajasthan."
+comments: false
+listing:
+  - id: custom-research-listings
+    template: research.ejs
+    contents: current.yml
+    max-items: 8
+  - id: custom-research-listings-2
+    template: research.ejs
+    contents: horizon.yml
+    max-items: 5
+---
+
+## Current Projects
+
+::: {#custom-research-listings}
+:::
+
+## On the Horizon {.mt-0}
+
+::: {#custom-research-listings-2}
+:::

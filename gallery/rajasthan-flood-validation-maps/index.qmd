@@ -1,0 +1,30 @@
+---
+title: "Rajasthan Flood Detection Validation Maps"
+subtitle: "District-level hits and misses against the India Flood Inventory."
+abstract: "District maps and heatmaps summarising how well SPI-based flood detections match documented flood events."
+date: 2026-10-01
+date-modified: today
+categories:
+  - Map Gallery
+image: ../../assets/thumbs/thumb-flood-validation.svg
+image-alt: "Abstract district map coloured by detection outcome."
+---
+
+## Task & Objectives
+
+Judge, district by district, whether a climate-based flood detection coincides with a documented flood.
+
+## Tools & Workflow
+
+- MATLAB (originally Python), with detections on a 0.25° grid and an administrative shapefile of 41 districts.
+- Monthly, fortnightly, and pentad time scales run in one script with built-in quality checks.
+
+## What It Shows
+
+Hits, misses, and false alarms per district, plus heatmaps across time scales. See the [validation project](../../research/rajasthan-flood-detection-validation/index.qmd).
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

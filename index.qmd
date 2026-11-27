@@ -1,0 +1,100 @@
+---
+title: "Homepage"
+description: "Hello, I'm Rithwik Vardhan and this is my online portfolio showcasing my research and technical projects. I am an M.Tech researcher in Water, Climate and Sustainability at IIT Indore, where I study hydroclimatic teleconnections, extreme rainfall and temperature, and drought–flood dynamics across India."
+description-meta: "The portfolio and professional website of Rithwik Vardhan, hydroclimatology researcher at IIT Indore."
+author-meta: Rithwik Vardhan Akkinepally
+pagetitle: "Portfolio | Rithwik Vardhan"
+date: 2026-01-01
+date-modified: today
+page-navigation: false
+toc: false
+sidebar: false
+format:
+  html:
+    css: index.css
+    comments: false
+---
+
+::: {#intro-container .column-screen }
+
+:::{.grid .column-page .mt-4 .mb-4}
+
+:::{.g-col-12 .g-col-md-12 .text-center}
+
+::: {.hero-title role="heading" aria-level="1"}
+Hydroclimatologist / Climate-Extremes Researcher / Data Specialist
+:::
+
+Hello, I'm Rithwik Vardhan, and this is my online portfolio showcasing my research and technical projects.
+
+:::
+
+:::
+:::
+
+
+:::{.column-page .mt-4 .fs-4 .text-uppercase}
+Emphasis Areas:
+:::
+
+
+:::{.grid .column-page }
+
+:::{.g-col-12 .g-col-md-6 .bg-info .p-3 .rounded .bg-contour .shadow }
+
+## Hydroclimate & Extremes {.text-white}
+
+- Teleconnections (ENSO & IOD)
+- Extreme Rainfall & Temperature Indices
+- Drought–Flood Dynamics & Whiplash
+- Climate Change & Water Resources
+
+:::
+
+:::{.g-col-12 .g-col-md-6 .bg-dark .p-3 .rounded .bg-contour .shadow }
+
+## Hydroinformatics & Remote Sensing {.text-white}
+
+- Gridded Climate Data (IMD, ERA5)
+- Statistical & Trend Analysis
+- SAR Remote Sensing
+- Scientific Computing in MATLAB & Python
+
+:::
+
+:::
+
+:::{.column-page .mt-4 .fs-4 .text-uppercase}
+Primary Works:
+:::
+
+:::{.grid .column-page .mb-4}
+
+:::{.g-col-12 .g-col-md-4 .bg-info .p-3 .rounded .bg-waves .shadow}
+### Research {.text-white}
+
+From ENSO/IOD teleconnections in Madhya Pradesh to drought–flood transitions in Rajasthan.
+
+[Learn More <i class="bi bi-arrow-right-short"></i>](research/index.qmd){.btn .btn-sm .btn-light .mt-3}
+
+:::
+
+:::{.g-col-12 .g-col-md-4 .bg-success .p-3 .rounded .bg-waves .shadow}
+### Project Gallery {.text-white}
+
+Maps, figures, talks, and reports from research and coursework.
+
+[Learn More <i class="bi bi-arrow-right-short"></i>](gallery/index.qmd){.btn .btn-sm .btn-light .mt-3}
+
+:::
+
+:::{.g-col-12 .g-col-md-4 .bg-warning .p-3 .rounded .bg-waves .shadow}
+### Resources {.text-white}
+
+Datasets, tools, and tutorials for hydroclimatology and hydroinformatics.
+
+[Learn More <i class="bi bi-arrow-right-short"></i>](resources/index.qmd){.btn .btn-sm .btn-light .mt-3}
+
+:::
+
+:::

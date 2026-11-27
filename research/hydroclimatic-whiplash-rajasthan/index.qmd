@@ -1,0 +1,32 @@
+---
+title: "Hydroclimatic Whiplash in Rajasthan"
+subtitle: Drought-to-flood and flood-to-drought transitions, from Barmer outwards.
+date: 2026-01-01
+date-modified: today
+abstract: "Hydroclimatic whiplash is the rapid switching between dry and wet extremes. This project builds a reproducible MATLAB pipeline to detect these transitions in Barmer, Rajasthan, and then scale it to every district in the state."
+categories:
+  - Graduate
+  - Drought
+  - Whiplash
+  - Rajasthan
+image: ../../assets/research/img-research-whiplash.svg
+image-alt: "Abstract illustration of a line swinging between a dry (negative) and wet (positive) index."
+---
+
+## Research Overview
+
+Consecutive dry and wet extremes can be more damaging than either alone: a drought leaves soil hardened and reservoirs low, and a sudden deluge then meets a landscape poorly able to absorb it. I study these **drought-to-flood (DTF)** and **flood-to-drought (FTD)** transitions in semi-arid Rajasthan, starting with Barmer, and explore the climate drivers behind them as a general hydrological question, not one specific to a single state.
+
+## Pipeline
+
+1. **Gridded inputs:** daily rainfall and potential evapotranspiration (PET), with ERA5 PET extracted from GRIB and converted to NetCDF (`wgrib2`).
+2. **Spatial weighting:** Thiessen (Voronoi) polygons built in QGIS/Python, with MATLAB interpolation and shapefile masking.
+3. **Drought indices:** semi-monthly **SPEI** (log-logistic distribution fitted by L-moments, with adaptive pooling and a gamma-clamp fallback for small-sample instability), **SPAI-3**, and a non-parametric **SPI** (Gringorten plotting position), extended from a single grid to a 45-grid framework.
+4. **Transition detection:** Run Theory to identify DTF and FTD events, with circular statistics for seasonality.
+5. **Outputs:** per-grid transition-frequency matrices, duration / magnitude / intensity metrics, and spatial maps over the Barmer shapefile.
+
+## Next Steps
+
+- Automate what is currently a per-district spreadsheet workflow so it runs over every Rajasthan district in MATLAB or Python.
+- Add high-resolution gridded soil moisture suitable for Indian semi-arid conditions.
+- Link transitions to ENSO and IOD phases. See [the ENSO/IOD project](../enso-iod-teleconnections-madhya-pradesh/index.qmd) and the [validation work](../rajasthan-flood-detection-validation/index.qmd).

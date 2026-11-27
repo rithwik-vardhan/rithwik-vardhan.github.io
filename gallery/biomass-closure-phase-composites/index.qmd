@@ -1,0 +1,30 @@
+---
+title: "BIOMASS P-band Closure-Phase Composites"
+subtitle: "Multi-polarisation coherence and closure phase over the Amazon."
+abstract: "RGB composites and closure-phase maps derived from ESA BIOMASS Level-1C products for an Amazon study area."
+date: 2026-10-15
+date-modified: today
+categories:
+  - Map Gallery
+image: ../../assets/thumbs/thumb-sar-composites.svg
+image-alt: "Abstract interferometric phase fringes."
+---
+
+## Task & Objectives
+
+Turn raw P-band SAR products into interpretable images that can reveal changes beneath the forest canopy.
+
+## Tools & Workflow
+
+- Python and Jupyter notebook processing raw BIOMASS L1C STA products.
+- Multi-polarisation coherence, closure-phase computation, and RGB composite generation.
+
+## What It Shows
+
+Closure-phase and coherence composites that feed the under-canopy flood model. See the [SAR project](../../research/under-canopy-flood-sar-closure-phase/index.qmd).
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->

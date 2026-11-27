@@ -1,0 +1,59 @@
+/*-- scss:defaults --*/
+
+// Fonts (same pairing as the reference site: slab headings, Rubik body)
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;700;900&family=Inconsolata:wght@200;500&family=Roboto+Slab:wght@100..900&family=Rubik:ital,wght@0,300..800;1,300..800&display=swap');
+
+// Colour system -------------------------------------------------------------
+$main-colour: #1b2c31;   // deep teal ink – hero, headings
+$dark-shade:  #191F3D;
+$light-shade: #fffbfa;
+
+$white:    #fff !default;
+$gray-100: #f8f9fa !default;
+$gray-200: #ebebeb !default;
+$gray-300: #dee2e6 !default;
+$gray-400: #ced4da !default;
+$gray-500: #adb5bd !default;
+$gray-600: #888 !default;
+$gray-700: #444 !default;
+$gray-800: #333 !default;
+$gray-900: #222 !default;
+$black:    #000 !default;
+
+$blue:   #268bd2 !default;
+$teal:   #20c997 !default;
+$cyan:   #268bd2 !default;
+
+// Semantic colours used by the home-page cards (.bg-info, .bg-success, ...)
+$primary:   $main-colour !default;
+$secondary: $gray-500 !default;
+$success:   #1f6f68;                 // water teal  -> Gallery card
+$info:      rgb(37, 83, 125);        // flood blue  -> emphasis card
+$warning:   rgb(147, 64, 30);        // drought terracotta -> Resources card
+$danger:    #f7f5f3 !default;
+$light:     rgb(233, 238, 244) !default;
+$dark:      #1b2c31 !default;
+
+// Page ------------------------------------------------------------------------
+$body-bg:        #f7f5f3 !default;
+$body-color:     $dark-shade !default;
+$headings-color: $main-colour !default;
+$link-color:     #1f7a6b !default;
+$input-bg:       $white !default;
+$popover-bg:     $white !default;
+
+$headings-font-family:   'Assistant', sans-serif !default;
+$font-family-sans-serif: 'Rubik', sans-serif !default;
+$font-family-monospace:  'Inconsolata', monospace !default;
+$font-size-root:         17px !default;
+$font-size-base:         1rem !default;
+$headings-font-weight:   700 !default;
+$toc-font-size:          16px !default;
+
+$navbar-bg: $light-shade !default;
+$navbar-fg: $primary !default;
+$navbar-hl: $cyan !default;
+$footer-bg: $body-bg !default;
+$footer-fg: $main-colour !default;
+
+$code-color: $main-colour !default;

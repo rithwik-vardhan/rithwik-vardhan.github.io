@@ -1,0 +1,26 @@
+---
+title: "Modelling the Drivers of Drought–Flood Transitions"
+subtitle: A layered learning and research path, from diagnostics to models.
+date: 2026-10-01
+date-modified: today
+abstract: "Understanding why drought flips to flood needs more than correlations. This page lays out how I plan to build modelling skills in layers, starting with simple, interpretable tools and adding complexity only when a question demands it."
+categories:
+  - Planning
+  - Hydrological Modelling
+image: ../../assets/research/img-research-modelling.svg
+image-alt: "Flow diagram: Diagnose, Simulate, Attribute."
+---
+
+## Why a Layered Path?
+
+Full regional climate models such as WRF are powerful but heavy for a first step. I'd rather build understanding upwards, so each layer answers a question the previous one raised.
+
+## The Plan
+
+1. **Diagnostics:** ERA5 and IMD analysis with ENSO/IOD composites, which is the foundation already built in my thesis work.
+2. **Simple hydrological models:** conceptual rainfall–runoff models such as GR4J and HBV, then the more physically based VIC model.
+3. **Land-surface models and ready-made outputs:** offline land-surface simulations or existing products for soil moisture and runoff.
+4. **Machine learning with attribution:** ML models with SHAP-based driver attribution to rank what drives transitions.
+5. **WRF, only if needed:** reserved for a specific event case study that genuinely requires a regional atmospheric model.
+
+Related: [Hydroclimatic Whiplash in Rajasthan](../hydroclimatic-whiplash-rajasthan/index.qmd).

@@ -1,0 +1,31 @@
+---
+title: "CE 203N Fluid Mechanics Tutorial Sets"
+subtitle: "Teaching-assistant work on fluid statics and pressure measurement."
+abstract: "Tutorial problem sets and grading support for CE 203N Fluid Mechanics, covering Pascal's law, pressure measurement, viscosity, and capillary rise."
+date: 2026-08-15
+date-modified: today
+categories:
+  - Report Gallery
+image: ../../assets/thumbs/thumb-fluid-tutorials.svg
+image-alt: "Illustration of a U-tube manometer."
+---
+
+## Task & Objectives
+
+Design tutorial questions that build conceptual understanding of fluid statics, and grade them consistently.
+
+## Tools & Workflow
+
+- Problem design around Pascal's law and manometry.
+- Checking official solution documents for errors.
+- Conceptual walkthroughs of fluid statics, viscosity, and capillary rise.
+
+## What It Shows
+
+Sets of tutorial questions with worked reasoning. They are used as course material, so solutions are shared only through the course.
+
+<!--
+  To show your real figure here, save it in this folder (e.g. img-figure.png), then:
+    1. add  ![Credit: Rithwik Vardhan](img-figure.png)  under "What It Shows"
+    2. replace the `image:` line above with your own thumbnail (e.g. image: img-figure.png)
+-->
