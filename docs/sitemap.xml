@@ -1,63 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rithwik-vardhan.github.io/learning/index.html</loc>
-    <lastmod>2026-11-29T08:08:34.477Z</lastmod>
+    <loc>https://rithwik-vardhan.github.io/experience/index.html</loc>
+    <lastmod>2026-11-29T12:09:04.344Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/contact.html</loc>
+    <loc>https://rithwik-vardhan.github.io/about/index.html</loc>
+    <lastmod>2026-11-29T12:09:04.345Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/resources/index.html</loc>
+    <lastmod>2026-11-09T13:52:17.135Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/ce203n-fluid-mechanics-tutorials/index.html</loc>
     <lastmod>2026-11-27T08:04:13.639Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/index.html</loc>
-    <lastmod>2026-11-29T08:22:13.403Z</lastmod>
+    <loc>https://rithwik-vardhan.github.io/gallery/index.html</loc>
+    <lastmod>2026-11-09T13:51:50.862Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/enso-phase-mean-shift-heatmaps/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/oni-dmi-interactive-timeseries/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/phase-distribution-kde-plots/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/barmer-whiplash-maps/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/enso-teleconnections-conference-paper/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.637Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/hydroclimatic-whiplash-rajasthan/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.637Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/modelling-drought-flood-transition-drivers/index.html</loc>
-    <lastmod>2026-11-09T13:51:22.922Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/rajasthan-flood-detection-validation/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/under-canopy-flood-sar-closure-phase/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/enso-iod-teleconnections-madhya-pradesh/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.635Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/research/index.html</loc>
-    <lastmod>2026-11-09T13:50:55.366Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/biomass-closure-phase-composites/index.html</loc>
+    <loc>https://rithwik-vardhan.github.io/gallery/enso-iod-correlation-maps/index.html</loc>
     <lastmod>2026-11-27T08:04:13.638Z</lastmod>
   </url>
   <url>
@@ -65,23 +29,67 @@
     <lastmod>2026-11-27T08:04:13.639Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/enso-iod-correlation-maps/index.html</loc>
+    <loc>https://rithwik-vardhan.github.io/gallery/biomass-closure-phase-composites/index.html</loc>
     <lastmod>2026-11-27T08:04:13.638Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/index.html</loc>
-    <lastmod>2026-11-09T13:51:50.862Z</lastmod>
+    <loc>https://rithwik-vardhan.github.io/research/index.html</loc>
+    <lastmod>2026-11-29T12:09:04.345Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/gallery/ce203n-fluid-mechanics-tutorials/index.html</loc>
+    <loc>https://rithwik-vardhan.github.io/research/enso-iod-teleconnections-madhya-pradesh/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.635Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/research/under-canopy-flood-sar-closure-phase/index.html</loc>
     <lastmod>2026-11-27T08:04:13.639Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/resources/index.html</loc>
-    <lastmod>2026-11-09T13:52:17.135Z</lastmod>
+    <loc>https://rithwik-vardhan.github.io/publications/index.html</loc>
+    <lastmod>2026-11-29T12:09:04.344Z</lastmod>
   </url>
   <url>
-    <loc>https://rithwik-vardhan.github.io/about/index.html</loc>
-    <lastmod>2026-11-27T08:04:13.635Z</lastmod>
+    <loc>https://rithwik-vardhan.github.io/research/rajasthan-flood-detection-validation/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/research/modelling-drought-flood-transition-drivers/index.html</loc>
+    <lastmod>2026-11-09T13:51:22.922Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/research/hydroclimatic-whiplash-rajasthan/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.637Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/enso-teleconnections-conference-paper/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.637Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/barmer-whiplash-maps/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/phase-distribution-kde-plots/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/oni-dmi-interactive-timeseries/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/gallery/enso-phase-mean-shift-heatmaps/index.html</loc>
+    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/index.html</loc>
+    <lastmod>2026-11-29T08:22:13.403Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/contact.html</loc>
+    <lastmod>2026-11-27T08:04:13.639Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rithwik-vardhan.github.io/learning/index.html</loc>
+    <lastmod>2026-11-29T08:08:34.477Z</lastmod>
   </url>
 </urlset>
