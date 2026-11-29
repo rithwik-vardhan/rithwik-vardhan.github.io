@@ -110,7 +110,7 @@ main.content, #quarto-content > main { margin-top: 0; }
    Put images in assets/cards/ (research.jpg, gallery.jpg, resources.jpg).
    --tint is the card colour laid over the photo: 0 = photo only, 1 = solid colour.
    Raise it for more colour/readable text, lower it to show more of the photo. */
-.photo-card { --tint: 0.00; background-size: cover; background-position: center; }
+.photo-card { --tint: 0.60; background-size: cover; background-position: center; }
 .card-research  { --rgb: 37,83,125;  background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/research.jpg"),  url("../assets/bg-waves.svg"); }
 .card-gallery   { --rgb: 31,111,104; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/gallery.jpg"),   url("../assets/bg-waves.svg"); }
 .card-resources { --rgb: 147,64,30;  background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/resources.jpg"), url("../assets/bg-waves.svg"); }
