@@ -117,3 +117,6 @@ main.content, #quarto-content > main { margin-top: 0; }
 .card-research  { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/research.jpg"),  url("../assets/bg-waves.svg"); }
 .card-gallery   { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/gallery.jpg"),   url("../assets/bg-waves.svg"); }
 .card-resources { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/resources.jpg"), url("../assets/bg-waves.svg"); }
+
+/* Navbar shows text only (logo hidden); the tab icon is assets/favicon.svg */
+.navbar-brand .brand-logo { display: none !important; }
