@@ -120,3 +120,9 @@ main.content, #quarto-content > main { margin-top: 0; }
 
 /* Navbar shows text only (logo hidden); the tab icon is assets/favicon.svg */
 .navbar-brand .brand-logo { display: none !important; }
+
+/* Learning & Engagements page: each entry is a dot with its details below */
+.learning-list ul { padding-left: 1.2rem; }
+.learning-list li { margin-bottom: 1rem; line-height: 1.5; }
+.learning-list li::marker { color: #1f6f68; }
+.photo-card .btn { text-shadow: none; }
