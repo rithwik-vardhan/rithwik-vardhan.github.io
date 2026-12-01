@@ -108,21 +108,32 @@ main.content, #quarto-content > main { margin-top: 0; }
 
 /* ---- Home page cards with your own photos ----
    Photos live in assets/cards/ (research.jpg, gallery.jpg, resources.jpg).
-   Each card has a dark layer on top of the photo so the white text stays readable:
-     --tint = strength of that layer (0 = photo only, 1 = solid colour)
-     --rgb  = its colour (0,0,0 = black, keeps your photo's own colours true)
-   Change the numbers on the three lines below to adjust each card separately. */
-.photo-card { background-size: cover; background-position: center; }
+   --img-opacity controls how strongly the photo shows: 1 = full photo, 0.6 = 60%, 0 = black.
+   Change it once on the .photo-card line to affect all three cards, or add it to a single
+   card line (e.g. .card-gallery { --img-opacity: 0.8; }) to change just that card. */
+.photo-card {
+  --img-opacity: 0.6;
+  background-color: #000;               /* neutral dark while the photo loads; no colour flash */
+  background-size: cover;
+  background-position: center;
+}
 .photo-card h3, .photo-card p { text-shadow: 0 1px 5px rgba(0,0,0,.65); }
-.card-research  { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/research.jpg"),  url("../assets/bg-waves.svg"); }
-.card-gallery   { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/gallery.jpg"),   url("../assets/bg-waves.svg"); }
-.card-resources { --rgb: 0,0,0; --tint: 0.30; background-image: linear-gradient(rgba(var(--rgb), var(--tint)), rgba(var(--rgb), var(--tint))), url("../assets/cards/resources.jpg"), url("../assets/bg-waves.svg"); }
+.card-research  { background-image: linear-gradient(rgba(0,0,0,calc(1 - var(--img-opacity))), rgba(0,0,0,calc(1 - var(--img-opacity)))), url("../assets/cards/research.jpg"); }
+.card-gallery   { background-image: linear-gradient(rgba(0,0,0,calc(1 - var(--img-opacity))), rgba(0,0,0,calc(1 - var(--img-opacity)))), url("../assets/cards/gallery.jpg"); }
+.card-resources { background-image: linear-gradient(rgba(0,0,0,calc(1 - var(--img-opacity))), rgba(0,0,0,calc(1 - var(--img-opacity)))), url("../assets/cards/resources.jpg"); }
+.photo-card .btn { text-shadow: none; }
 
-/* Navbar shows text only (logo hidden); the tab icon is assets/favicon.svg */
-.navbar-brand .brand-logo { display: none !important; }
-
-/* Learning & Engagements page: each entry is a dot with its details below */
+/* ---- Entry lists (Experience, Publications, Learning & Engagements, Education) ---- */
 .learning-list ul { padding-left: 1.2rem; }
 .learning-list li { margin-bottom: 1rem; line-height: 1.5; }
 .learning-list li::marker { color: #1f6f68; }
-.photo-card .btn { text-shadow: none; }
+
+/* Experience: role, institute and (bold) duration stacked, description as dash points */
+.exp-list li > p { margin-bottom: 0; }
+.exp-list ul ul { margin: .35rem 0 0; padding-left: 1.1rem; list-style-type: "\2013  "; }
+.exp-list ul ul li { margin-bottom: .2rem; }
+.exp-list > ul > li { margin-bottom: 1.3rem; }
+
+/* More space between the dark title bar and the first heading on every section page */
+#quarto-document-content > section.level2:first-of-type,
+#quarto-document-content > div.quarto-listing:first-of-type { margin-top: 2.4rem; }
