@@ -136,4 +136,4 @@ main.content, #quarto-content > main { margin-top: 0; }
 
 /* More space between the dark title bar and the first heading on every section page */
 #quarto-document-content > section.level2:first-of-type,
-#quarto-document-content > div.quarto-listing:first-of-type { margin-top: 1.8rem; }
+#quarto-document-content > div.quarto-listing:first-of-type { margin-top: 1.2rem; }
