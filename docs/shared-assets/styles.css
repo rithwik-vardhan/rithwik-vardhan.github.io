@@ -150,10 +150,19 @@ main.content, #quarto-content > main { margin-top: 0; }
 .domain-row a { display: block; }
 .domain-row img, .domain-row .domain-fig { margin: 0; width: 100%; height: auto; max-height: 50vh; object-fit: contain; object-position: top left; }
 
-/* Academic Mentors: two profiles per row (one per row on phones). Name link colour: .mentor-name below. */
+/* Academic Mentors: two profiles per row, photo beside the text (photo above the text on phones). */
 .mentor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 1rem; }
-.mentor { background: #fff; border: 1px solid #e2dfda; border-radius: .4rem; padding: 1.1rem 1.25rem; }
+.mentor { display: flex; gap: 1rem; align-items: flex-start; background: #fff; border: 1px solid #e2dfda; border-radius: .4rem; padding: 1.1rem 1.25rem; }
+.mentor > p:first-child { margin: 0; flex: 0 0 110px; }
+.mentor .mentor-photo { display: block; width: 110px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: .3rem; }
+.mentor .mentor-text { min-width: 0; }
 .mentor p { margin: 0 0 .45rem; line-height: 1.5; font-size: .95rem; color: #444; }
-.mentor p:last-child { margin-bottom: 0; }
-.mentor a.mentor-name { color: #0b57d0; font-weight: 400; font-size: 1.2rem; }
-@media (max-width: 575.98px) { .mentor-grid { grid-template-columns: 1fr; } }
+.mentor .mentor-text p:last-child { margin-bottom: 0; }
+.mentor a.mentor-name { color: #000; font-weight: 700; font-size: 1.15rem; }
+@media (max-width: 767.98px) {
+  .mentor { flex-direction: column; gap: .7rem; padding: .85rem; }
+  .mentor > p:first-child { flex: none; width: 100%; }
+  .mentor .mentor-photo { width: 100%; }
+  .mentor p { font-size: .8rem; }
+  .mentor a.mentor-name { font-size: 1rem; }
+}
