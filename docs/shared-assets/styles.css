@@ -136,4 +136,15 @@ main.content, #quarto-content > main { margin-top: 0; }
 
 /* More space between the dark title bar and the first heading on every section page */
 #quarto-document-content > section.level2:first-of-type,
-#quarto-document-content > div.quarto-listing:first-of-type { margin-top: 1.3rem; }
+#quarto-document-content > div.quarto-listing:first-of-type { margin-top: 2.4rem; }
+
+/* Research Domains: sub-domain bullets, then a stack of figures per domain */
+.domain ul { padding-left: 1.2rem; margin-bottom: 1rem; }
+.domain li::marker { color: #1f6f68; }
+.domain-fig, .domain img { display: block; width: 100%; height: auto; margin: 1rem 0; border-radius: 4px; }
+
+/* Research Domains: two figures in one row. --cols (set per row in index.qmd) holds each figure's width/height ratio, so both share the same height and shrink with the screen. Height is capped at half the screen. */
+.domain-row { display: grid; grid-template-columns: var(--cols, 1fr 1fr); gap: 0.6rem; margin: 1rem 0; align-items: start; }
+.domain-row p { margin: 0; min-width: 0; }
+.domain-row a { display: block; }
+.domain-row img, .domain-row .domain-fig { margin: 0; width: 100%; height: auto; max-height: 50vh; object-fit: contain; object-position: top left; }
