@@ -128,6 +128,23 @@
   </header>
   
   
+  <style>
+  /* Academic Mentors: two profiles per row; every photo has the same shape and scales with the card. Edit here. */
+  #quarto-document-content > div.mentor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin: 2.4rem 0 1rem; }
+  .mentor-grid .mentor { display: flex; gap: 1rem; align-items: flex-start; background: #fff; border: 1px solid #e2dfda; border-radius: .4rem; padding: 1.1rem 1.25rem; }
+  .mentor-grid .mentor > p:first-child { margin: 0; flex: 0 0 34%; max-width: 140px; }
+  .mentor-grid .mentor-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: .3rem; }
+  .mentor-grid .mentor-text { min-width: 0; }
+  .mentor-grid .mentor p { margin: 0 0 .45rem; line-height: 1.5; font-size: .95rem; color: #444; }
+  .mentor-grid .mentor-text p:last-child { margin-bottom: 0; }
+  .mentor-grid a.mentor-name { color: #000; font-weight: 700; font-size: 1.05rem; }
+  @media (max-width: 1199.98px) {
+    .mentor-grid .mentor { flex-direction: column; gap: .7rem; padding: .85rem; }
+    .mentor-grid .mentor > p:first-child { flex: none; width: 100%; max-width: 150px; }
+    .mentor-grid .mentor p { font-size: .8rem; }
+    .mentor-grid a.mentor-name { font-size: 1rem; }
+  }
+  </style>
   <div class="mentor-grid">
   <div class="mentor">
   <p><img src="../assets/mentors/unmesh-khati.jpg" class="mentor-photo" alt="Dr. Unmesh Khati"></p>
@@ -159,7 +176,7 @@
   <div class="mentor">
   <p><img src="../assets/mentors/shravan-kumar.jpg" class="mentor-photo" alt="Er. Shravan Kumar S M"></p>
   <div class="mentor-text">
-  <p><a href="https://sreenidhi.edu.in/departments-faculty/er-shravan-kumar-s-m/" class="mentor-name">Er. Shravan Kumar S M</a></p>
+  <p><a href="https://sreenidhi.edu.in/departments-faculty/er-shravan-kumar-s-m/" class="mentor-name">Er. Shravan Kumar S&nbsp;M</a></p>
   <p>Assistant Professor<br>
   Department of Civil Engineering<br>
   Sreenidhi Institute of Science and Technology, Hyderabad</p>
