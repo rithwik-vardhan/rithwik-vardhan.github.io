@@ -1,0 +1,32 @@
+/* Home page only ---------------------------------------------------- */
+
+#site-title-banner { display: none !important; }
+main { margin-top: 0; }
+#quarto-content > * { padding-top: 0; }
+
+#intro-container {
+  padding: 0;
+  color: #fff;
+  background-color: #1b2c31;
+  background-image: radial-gradient(rgba(255,255,255,.08) 1.2px, transparent 1.7px),
+                    url("assets/bg-contour.svg");
+  background-size: 9px 9px, cover;
+  background-position: 0 0, center;
+}
+#intro-container h1, #intro-container .hero-title {
+  font-weight: 600;
+  font-size: clamp(1.3em, 5vw, 1.9em);
+  line-height: 1.2;
+  margin-top: .5em;
+  margin-bottom: .5rem;
+  font-family: "Roboto Slab", serif;
+}
+#intro-container p { max-width: 46em; margin-left: auto; margin-right: auto; }
+
+@media (max-width: 1000px) {
+  #intro-container { text-align: center; }
+}
+
+.grid .bg-info, .grid .bg-dark, .grid .bg-success, .grid .bg-primary, .grid .bg-warning { color: #fff; }
+.grid h2, .grid h3 { border-bottom-color: rgba(255,255,255,.7); }
+.grid ul { margin-bottom: 0; }
