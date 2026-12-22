@@ -166,3 +166,10 @@ main.content, #quarto-content > main { margin-top: 0; }
   .mentor p { font-size: .8rem; }
   .mentor a.mentor-name { font-size: 1rem; }
 }
+
+/* Desktop / laptop: keep the top ribbon (navbar) fixed while scrolling */
+@media (min-width: 1200px) {
+  nav.navbar { position: sticky; top: 0; z-index: 1030; background-color: #f7f5f3 !important; box-shadow: 0 1px 4px rgba(0,0,0,.10); }
+  html { scroll-padding-top: 4rem; }
+  #TOC, .sidebar, #quarto-margin-sidebar { top: 4.5rem !important; }
+}
