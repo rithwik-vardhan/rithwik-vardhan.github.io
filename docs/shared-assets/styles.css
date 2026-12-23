@@ -173,3 +173,6 @@ html { scroll-padding-top: 4rem; }
 @media (min-width: 1200px) {
   #TOC, .sidebar, #quarto-margin-sidebar { top: 4.5rem !important; }
 }
+
+/* No gap between the top ribbon and the dark title banner on sub-pages */
+main#quarto-document-content { padding-top: 0 !important; }
