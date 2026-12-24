@@ -1,7 +1,7 @@
 ---
 title: "Homepage"
-description: "Hello, I'm Rithwik Vardhan and this is my online portfolio showcasing my research and technical projects. I am an M.Tech researcher in Water, Climate and Sustainability at IIT Indore, where I study hydroclimatic teleconnections, extreme rainfall and temperature, and drought–flood dynamics across India."
-description-meta: "The portfolio and professional website of Rithwik Vardhan, hydroclimatology researcher at IIT Indore."
+description: "Hello, I'm Rithwik Vardhan Akkinepally, and this is my online portfolio documenting my work across radar remote sensing, GIS, and climate research."
+description-meta: "Hello, I'm Rithwik Vardhan Akkinepally, and this is my online portfolio documenting my work across radar remote sensing, GIS, and climate research."
 author-meta: Rithwik Vardhan Akkinepally
 pagetitle: "Portfolio | Rithwik Vardhan"
 date: 2026-01-01
